@@ -1,0 +1,10 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class asrz {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void a(int i, ains ainsVar) {
+        ainsVar.e("Bugle.Rcs.Groups.Recreation.Counts", i - 1);
+    }
+}

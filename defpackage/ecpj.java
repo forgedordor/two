@@ -1,0 +1,23 @@
+package defpackage;
+
+import android.content.Context;
+import java.util.Set;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class ecpj implements ecpl {
+    public final Context a;
+    public final long b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ecpj(Context context, long j) {
+        this.a = context;
+        this.b = j;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ecpl
+    public final long a(Set set) {
+        throw null;
+    }
+}

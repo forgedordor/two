@@ -1,0 +1,46 @@
+package defpackage;
+
+import java.util.HashMap;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public class ebjw {
+    public final String d;
+    public final HashMap c = new HashMap();
+    public int e = -1;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ebjw(String str) {
+        this.d = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public boolean c() {
+        return h("To-Path") && h("From-Path");
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String d() {
+        return (String) this.c.get("From-Path");
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String e(String str) {
+        return (String) this.c.get(str);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String f() {
+        return (String) this.c.get("To-Path");
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void g(String str, String str2) {
+        this.c.put(str, str2);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final boolean h(String str) {
+        return this.c.containsKey(str);
+    }
+}

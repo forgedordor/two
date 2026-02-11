@@ -1,0 +1,75 @@
+package j$.util;
+
+import java.util.function.Consumer;
+
+/* loaded from: classes9.dex */
+public final /* synthetic */ class Y implements Spliterator {
+    public final /* synthetic */ java.util.Spliterator a;
+
+    /* JADX DEBUG: Marked for inline */
+    /* JADX DEBUG: Method not inlined, still used in: [j$.util.Y.a(java.util.Spliterator):j$.util.Spliterator] */
+    public /* synthetic */ Y(java.util.Spliterator spliterator) {
+        this.a = spliterator;
+    }
+
+    /* JADX DEBUG: Class process forced to load method for inline: j$.util.V.a(java.util.Spliterator$OfPrimitive):j$.util.X */
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static /* synthetic */ Spliterator a(java.util.Spliterator spliterator) {
+        if (spliterator == null) {
+            return null;
+        }
+        return spliterator instanceof Z ? ((Z) spliterator).a : S.C(spliterator) ? V.a(S.f(spliterator)) : new Y(spliterator);
+    }
+
+    @Override // j$.util.Spliterator
+    public final /* synthetic */ int characteristics() {
+        return this.a.characteristics();
+    }
+
+    public final /* synthetic */ boolean equals(Object obj) {
+        java.util.Spliterator spliterator = this.a;
+        if (obj instanceof Y) {
+            obj = ((Y) obj).a;
+        }
+        return spliterator.equals(obj);
+    }
+
+    @Override // j$.util.Spliterator
+    public final /* synthetic */ long estimateSize() {
+        return this.a.estimateSize();
+    }
+
+    @Override // j$.util.Spliterator
+    public final /* synthetic */ void forEachRemaining(Consumer consumer) {
+        this.a.forEachRemaining(consumer);
+    }
+
+    @Override // j$.util.Spliterator
+    public final /* synthetic */ java.util.Comparator getComparator() {
+        return this.a.getComparator();
+    }
+
+    @Override // j$.util.Spliterator
+    public final /* synthetic */ long getExactSizeIfKnown() {
+        return this.a.getExactSizeIfKnown();
+    }
+
+    @Override // j$.util.Spliterator
+    public final /* synthetic */ boolean hasCharacteristics(int i) {
+        return this.a.hasCharacteristics(i);
+    }
+
+    public final /* synthetic */ int hashCode() {
+        return this.a.hashCode();
+    }
+
+    @Override // j$.util.Spliterator
+    public final /* synthetic */ boolean tryAdvance(Consumer consumer) {
+        return this.a.tryAdvance(consumer);
+    }
+
+    @Override // j$.util.Spliterator
+    public final /* synthetic */ Spliterator trySplit() {
+        return a(this.a.trySplit());
+    }
+}

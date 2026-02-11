@@ -1,0 +1,28 @@
+package defpackage;
+
+/* compiled from: PG */
+@fdac
+/* loaded from: classes.dex */
+public final class khh {
+    public final int a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static String a(int i) {
+        return i == 1 ? "LineHeightStyle.Trim.FirstLineTop" : i == 16 ? "LineHeightStyle.Trim.LastLineBottom" : i == 17 ? "LineHeightStyle.Trim.Both" : i == 0 ? "LineHeightStyle.Trim.None" : "Invalid";
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final boolean equals(Object obj) {
+        return (obj instanceof khh) && this.a == ((khh) obj).a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int hashCode() {
+        return this.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return a(this.a);
+    }
+}

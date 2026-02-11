@@ -1,0 +1,72 @@
+package com.google.android.rcs.client.messaging.data;
+
+import defpackage.efjf;
+import j$.util.Optional;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class AutoValue_GroupMember extends GroupMember {
+    private final String a;
+    private final RcsDestinationId b;
+    private final Optional c;
+    private final boolean d;
+    private final efjf e;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public AutoValue_GroupMember(String str, RcsDestinationId rcsDestinationId, Optional optional, boolean z, efjf efjfVar) {
+        this.a = str;
+        this.b = rcsDestinationId;
+        this.c = optional;
+        this.d = z;
+        this.e = efjfVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.android.rcs.client.messaging.data.GroupMember
+    public final efjf a() {
+        return this.e;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.android.rcs.client.messaging.data.GroupMember
+    public final RcsDestinationId b() {
+        return this.b;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.android.rcs.client.messaging.data.GroupMember
+    public final Optional c() {
+        return this.c;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.android.rcs.client.messaging.data.GroupMember
+    public final String d() {
+        return this.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.android.rcs.client.messaging.data.GroupMember
+    public final boolean e() {
+        return this.d;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (obj instanceof GroupMember) {
+            GroupMember groupMember = (GroupMember) obj;
+            if (this.a.equals(groupMember.d()) && this.b.equals(groupMember.b()) && this.c.equals(groupMember.c()) && this.d == groupMember.e() && this.e.equals(groupMember.a())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int hashCode() {
+        return ((((((((this.a.hashCode() ^ 1000003) * 1000003) ^ this.b.hashCode()) * 1000003) ^ this.c.hashCode()) * 1000003) ^ (true != this.d ? 1237 : 1231)) * 1000003) ^ this.e.hashCode();
+    }
+}

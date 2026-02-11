@@ -1,0 +1,58 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public enum elqn implements evst {
+    UNKNOWN_P2P_SUGGESTION_EVENT_TYPE(0),
+    P2P_SUGGESTION_SENT_MESSAGE(1),
+    P2P_SUGGESTION_REQUEST(2),
+    P2P_SUGGESTION_CLICK(3),
+    P2P_SUGGESTION_LONG_PRESS(6),
+    P2P_SUGGESTION_RECEIVED_MESSAGE(4),
+    P2P_SUGGESTION_FEEDBACK_BUTTON_CLICK(5),
+    P2P_SUGGESTION_CALENDAR_EVENT_SAVED(8);
+
+    public final int i;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    elqn(int i) {
+        this.i = i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static elqn b(int i) {
+        switch (i) {
+            case 0:
+                return UNKNOWN_P2P_SUGGESTION_EVENT_TYPE;
+            case 1:
+                return P2P_SUGGESTION_SENT_MESSAGE;
+            case 2:
+                return P2P_SUGGESTION_REQUEST;
+            case 3:
+                return P2P_SUGGESTION_CLICK;
+            case 4:
+                return P2P_SUGGESTION_RECEIVED_MESSAGE;
+            case 5:
+                return P2P_SUGGESTION_FEEDBACK_BUTTON_CLICK;
+            case 6:
+                return P2P_SUGGESTION_LONG_PRESS;
+            case 7:
+            default:
+                return null;
+            case 8:
+                return P2P_SUGGESTION_CALENDAR_EVENT_SAVED;
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.evst
+    public final int a() {
+        return this.i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.lang.Enum
+    public final String toString() {
+        return Integer.toString(this.i);
+    }
+}

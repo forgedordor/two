@@ -1,0 +1,15 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final /* synthetic */ class erzg {
+    public final /* synthetic */ erzj a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void a(boolean z) {
+        if (z) {
+            return;
+        }
+        ((esfo) this.a.f.a()).c();
+    }
+}

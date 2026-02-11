@@ -1,0 +1,42 @@
+package defpackage;
+
+import com.google.android.apps.messaging.shared.datamodel.data.common.MessageCoreData;
+import j$.time.Instant;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+final class csow extends fcyz implements fdat {
+    final /* synthetic */ cspf a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public csow(cspf cspfVar, fcxy fcxyVar) {
+        super(2, fcxyVar);
+        this.a = cspfVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fdat
+    public final /* bridge */ /* synthetic */ Object a(Object obj, Object obj2) {
+        return ((csow) c((fdjx) obj, (fcxy) obj2)).b(fctx.a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyt
+    public final Object b(Object obj) throws Throwable {
+        fctl.b(obj);
+        cspf cspfVar = this.a;
+        MessageCoreData messageCoreDataI = ((baxe) cspfVar.e.b()).i(cspfVar.g);
+        Long l = messageCoreDataI != null ? new Long(messageCoreDataI.o()) : null;
+        if (l == null) {
+            return null;
+        }
+        return Instant.ofEpochMilli(l.longValue());
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyt
+    public final fcxy c(Object obj, fcxy fcxyVar) {
+        return new csow(this.a, fcxyVar);
+    }
+}

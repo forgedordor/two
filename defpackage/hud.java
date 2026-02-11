@@ -1,0 +1,30 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class hud {
+    public int a;
+    public int b;
+    public int c;
+    final /* synthetic */ huf d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public hud(huf hufVar) {
+        this.d = hufVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int a(int i) {
+        return this.d.c[this.b + i];
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final hty b() {
+        return this.d.a[this.a];
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final Object c(int i) {
+        return this.d.e[this.c + i];
+    }
+}

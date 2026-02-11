@@ -1,0 +1,13 @@
+package defpackage;
+
+import java.util.concurrent.TimeUnit;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public final class ddmp {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static boolean a(evvp evvpVar, long j, long j2, long j3) {
+        long millis = (TimeUnit.SECONDS.toMillis(evvpVar.b) + TimeUnit.NANOSECONDS.toMillis(evvpVar.c)) - j;
+        return j2 <= millis && millis < j3;
+    }
+}

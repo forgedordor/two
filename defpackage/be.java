@@ -1,0 +1,54 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class be {
+    public float d;
+    public int h;
+    public int a = -1;
+    public int b = -1;
+    public int c = 0;
+    public final float[] e = new float[6];
+    az[] f = new az[8];
+    int g = 0;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public be(int i) {
+        this.h = i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final void a(az azVar) {
+        int i = 0;
+        for (int i2 = 0; i2 < this.g; i2++) {
+            if (this.f[i2] == azVar) {
+                while (true) {
+                    int i3 = this.g;
+                    if (i >= (i3 - i2) - 1) {
+                        this.g = i3 - 1;
+                        return;
+                    }
+                    az[] azVarArr = this.f;
+                    int i4 = i2 + i;
+                    azVarArr[i4] = azVarArr[i4 + 1];
+                    i++;
+                }
+            }
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void b() {
+        this.h = 5;
+        this.c = 0;
+        this.a = -1;
+        this.b = -1;
+        this.d = 0.0f;
+        this.g = 0;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return "null";
+    }
+}

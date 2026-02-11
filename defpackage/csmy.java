@@ -1,0 +1,23 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+final class csmy implements adf {
+    final /* synthetic */ csmz a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public csmy(csmz csmzVar) {
+        this.a = csmzVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.adf
+    public final void a() {
+        csmz csmzVar = this.a;
+        if (csmzVar.n) {
+            return;
+        }
+        csmzVar.n = true;
+        csmzVar.bb();
+    }
+}

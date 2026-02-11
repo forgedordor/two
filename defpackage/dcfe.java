@@ -1,0 +1,18 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public final class dcfe {
+    public final dceu a;
+    public final dcfd b;
+    public final String c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dcfe(String str, dceu dceuVar, dcfd dcfdVar) {
+        dclh.n(dceuVar, "Cannot construct an Api with a null ClientBuilder");
+        dclh.n(dcfdVar, "Cannot construct an Api with a null ClientKey");
+        this.c = str;
+        this.a = dceuVar;
+        this.b = dcfdVar;
+    }
+}

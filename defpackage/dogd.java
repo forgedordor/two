@@ -1,0 +1,56 @@
+package defpackage;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dogd extends dogg {
+    public static final Parcelable.Creator<dogd> CREATOR = new dogc();
+    private final String a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public dogd(String str) {
+        super(str);
+        str.getClass();
+        this.a = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dogg, defpackage.dogj
+    public final String a() {
+        return this.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof dogd) && fdbq.f(this.a, ((dogd) obj).a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int hashCode() {
+        return this.a.hashCode();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return "UnknownAudioFormat(subType=" + this.a + ")";
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.getClass();
+        parcel.writeString(this.a);
+    }
+}

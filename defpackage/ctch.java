@@ -1,0 +1,42 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public enum ctch implements evst {
+    ACTION_UNSPECIFIED(0),
+    ACTION_ACCEPT_NOTICE(1),
+    ACTION_USE_WITHOUT_AN_ACCOUNT(2);
+
+    public final int d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    ctch(int i) {
+        this.d = i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static ctch b(int i) {
+        if (i == 0) {
+            return ACTION_UNSPECIFIED;
+        }
+        if (i == 1) {
+            return ACTION_ACCEPT_NOTICE;
+        }
+        if (i != 2) {
+            return null;
+        }
+        return ACTION_USE_WITHOUT_AN_ACCOUNT;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.evst
+    public final int a() {
+        return this.d;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.lang.Enum
+    public final String toString() {
+        return Integer.toString(this.d);
+    }
+}

@@ -1,0 +1,23 @@
+package defpackage;
+
+import java.net.Proxy;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final /* synthetic */ class ffal {
+    public static final /* synthetic */ int[] a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        int[] iArr = new int[Proxy.Type.values().length];
+        try {
+            iArr[Proxy.Type.DIRECT.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            iArr[Proxy.Type.HTTP.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        a = iArr;
+    }
+}

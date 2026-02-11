@@ -1,0 +1,22 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class feiw extends evsf implements evui {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public feiw() {
+        super(feix.a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void a(Iterable iterable) {
+        copyOnWrite();
+        feix feixVar = (feix) this.instance;
+        feix feixVar2 = feix.a;
+        evtg evtgVar = feixVar.u;
+        if (!evtgVar.c()) {
+            feixVar.u = evsn.mutableCopy(evtgVar);
+        }
+        evpz.addAll(iterable, feixVar.u);
+    }
+}

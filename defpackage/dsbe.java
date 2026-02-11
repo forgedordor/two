@@ -1,0 +1,25 @@
+package defpackage;
+
+import android.content.Context;
+import android.view.accessibility.AccessibilityManager;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dsbe {
+    private static final eksp a = eksp.c("GnpSdk");
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static String a(Context context) {
+        return lad.a(context.getResources().getConfiguration()).f(0).toLanguageTag();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static boolean b(Context context) {
+        if (context == null) {
+            ((eksl) ((eksl) a.j()).h("com/google/android/libraries/internal/growth/growthkit/internal/common/DeviceUtils", "isTalkBackEnabled", 64, "DeviceUtils.java")).q("Null context passed to isTalkBackEnabled");
+            return false;
+        }
+        AccessibilityManager accessibilityManager = (AccessibilityManager) context.getSystemService(AccessibilityManager.class);
+        return (accessibilityManager == null || !accessibilityManager.isEnabled() || accessibilityManager.getEnabledAccessibilityServiceList(1).isEmpty()) ? false : true;
+    }
+}

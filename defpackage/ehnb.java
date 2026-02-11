@@ -1,0 +1,16 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class ehnb {
+    public final /* synthetic */ ejwi a;
+    final /* synthetic */ ehmx b;
+    final /* synthetic */ ehnu c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ehnb(ejwi ejwiVar, ehmx ehmxVar, ehnu ehnuVar) {
+        this.a = ejwiVar;
+        this.b = ehmxVar;
+        this.c = ehnuVar;
+    }
+}

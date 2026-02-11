@@ -1,0 +1,21 @@
+package defpackage;
+
+import com.google.android.ims.rcsservice.businessinfo.BasePaymentResult;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public enum dgwq {
+    GONE(410, "Gone"),
+    DISCONNECT(480, "Bearer temporarily unavailable"),
+    LEAVE(BasePaymentResult.ERROR_REQUEST_FAILED, "Call completed"),
+    LEAVE_INVOLUNTARILY(503, "Service Unavailable");
+
+    public final int e;
+    public final String f;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    dgwq(int i, String str) {
+        this.e = i;
+        this.f = str;
+    }
+}

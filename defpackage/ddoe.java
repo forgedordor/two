@@ -1,0 +1,36 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public final class ddoe {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static String a(int i) {
+        if (i == 100) {
+            return "HIGH_ACCURACY";
+        }
+        if (i == 102) {
+            return "BALANCED_POWER_ACCURACY";
+        }
+        if (i == 104) {
+            return "LOW_POWER";
+        }
+        if (i == 105) {
+            return "PASSIVE";
+        }
+        throw new IllegalArgumentException();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void b(int i) {
+        boolean z;
+        if (i == 100 || i == 102 || i == 104) {
+            z = true;
+        } else if (i == 105) {
+            i = 105;
+            z = true;
+        } else {
+            z = false;
+        }
+        dclh.c(z, "priority %d must be a Priority.PRIORITY_* constant", Integer.valueOf(i));
+    }
+}

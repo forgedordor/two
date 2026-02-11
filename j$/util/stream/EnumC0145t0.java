@@ -1,0 +1,18 @@
+package j$.util.stream;
+
+/* renamed from: j$.util.stream.t0, reason: case insensitive filesystem */
+/* loaded from: classes9.dex */
+public enum EnumC0145t0 {
+    ANY(true, true),
+    ALL(false, false),
+    NONE(true, false);
+
+    public final boolean a;
+    public final boolean b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    EnumC0145t0(boolean z, boolean z2) {
+        this.a = z;
+        this.b = z2;
+    }
+}

@@ -1,0 +1,18 @@
+package defpackage;
+
+import java.util.List;
+import java.util.Set;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class agj extends ajn {
+    public final String a;
+    public final List b;
+    public Set c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public agj(String str, List list) {
+        this.a = str;
+        this.b = list;
+    }
+}

@@ -1,0 +1,17 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class awok implements dqsj {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dqsj
+    public final String a() {
+        return "group_members";
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dqsj
+    public final void b(dqsy dqsyVar) {
+        awoq.c(dqsyVar);
+    }
+}

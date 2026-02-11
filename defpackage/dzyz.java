@@ -1,0 +1,31 @@
+package defpackage;
+
+import android.util.Log;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+final class dzyz extends dzzh {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dzyz(dzzf dzzfVar, String str, Float f) {
+        super(dzzfVar, str, f, false);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dzzh
+    public final /* bridge */ /* synthetic */ Object a(Object obj) {
+        if (obj instanceof Float) {
+            return (Float) obj;
+        }
+        if (obj instanceof Double) {
+            return Float.valueOf(((Double) obj).floatValue());
+        }
+        if (obj instanceof String) {
+            try {
+                return Float.valueOf(Float.parseFloat((String) obj));
+            } catch (NumberFormatException unused) {
+            }
+        }
+        Log.e("PhenotypeFlag", dzxt.b(obj, this, "Invalid float value for "));
+        return null;
+    }
+}

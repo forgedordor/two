@@ -1,0 +1,32 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes7.dex */
+final class cess implements cmir {
+    final /* synthetic */ ceto a;
+    final /* synthetic */ ains b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public cess(ceto cetoVar, ains ainsVar) {
+        this.a = cetoVar;
+        this.b = ainsVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.cmir
+    public final /* synthetic */ eiju a() {
+        return cmiq.a();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.cmir
+    public final eiju b() {
+        return eiju.g(this.a.a.a());
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.cmis
+    public final void c() {
+        this.b.c("Bugle.Tachyon.Gaia_Registration.Data.Migration.Counts");
+    }
+}

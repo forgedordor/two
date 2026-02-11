@@ -1,0 +1,26 @@
+package defpackage;
+
+import java.util.HashMap;
+import java.util.Map;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public final class dbim {
+    static final String[] a = {"text1", "text2", "icon", "intent_action", "intent_data", "intent_data_id", "intent_extra_data", "suggest_large_icon", "intent_activity", "thing_proto"};
+    private static final Map b = new HashMap(10);
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        for (int i = 0; i < 10; i++) {
+            b.put(a[i], Integer.valueOf(i));
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static String a(int i) {
+        if (i < 0 || i >= 10) {
+            return null;
+        }
+        return a[i];
+    }
+}

@@ -1,0 +1,31 @@
+package defpackage;
+
+import android.telephony.SmsMessage;
+
+/* compiled from: PG */
+/* loaded from: classes8.dex */
+final /* synthetic */ class clex {
+    static final /* synthetic */ int[] a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        int[] iArr = new int[SmsMessage.MessageClass.values().length];
+        a = iArr;
+        try {
+            iArr[SmsMessage.MessageClass.CLASS_0.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            a[SmsMessage.MessageClass.CLASS_1.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            a[SmsMessage.MessageClass.CLASS_2.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            a[SmsMessage.MessageClass.CLASS_3.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+    }
+}

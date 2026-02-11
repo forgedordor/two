@@ -1,0 +1,61 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public enum aklm implements evst {
+    UNKNOWN(0),
+    BUGLE(1),
+    SATELLITE(2),
+    WEAR_PHONE_RELAY(3),
+    PENPAL_BOT(4),
+    WEAR_RETAIL(5),
+    RBM(6),
+    EMERGENCY(7),
+    UNRECOGNIZED(-1);
+
+    private final int k;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    aklm(int i) {
+        this.k = i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static aklm b(int i) {
+        switch (i) {
+            case 0:
+                return UNKNOWN;
+            case 1:
+                return BUGLE;
+            case 2:
+                return SATELLITE;
+            case 3:
+                return WEAR_PHONE_RELAY;
+            case 4:
+                return PENPAL_BOT;
+            case 5:
+                return WEAR_RETAIL;
+            case 6:
+                return RBM;
+            case 7:
+                return EMERGENCY;
+            default:
+                return null;
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.evst
+    public final int a() {
+        if (this != UNRECOGNIZED) {
+            return this.k;
+        }
+        throw new IllegalArgumentException("Can't get the number of an unknown enum value.");
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.lang.Enum
+    public final String toString() {
+        return Integer.toString(this.k);
+    }
+}

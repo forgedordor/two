@@ -1,0 +1,64 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+public final class agaq implements agaj, afzz {
+    public final int a;
+    private final afzv b;
+    private final String c = "RequestedState";
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public agaq(int i, afzv afzvVar) {
+        this.a = i;
+        this.b = afzvVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.afzu
+    public final int a() {
+        return this.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.afzu
+    public final /* synthetic */ afzy b() {
+        return this.b;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.agaj
+    public final String c() {
+        return this.c;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.agaj
+    public final void d(afzu afzuVar) {
+        afzuVar.getClass();
+        if (!(afzuVar instanceof agah)) {
+            throw new agai(afzuVar, this.c, this.b, this.a);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof agaq)) {
+            return false;
+        }
+        agaq agaqVar = (agaq) obj;
+        return this.a == agaqVar.a && fdbq.f(this.b, agaqVar.b);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int hashCode() {
+        return (this.a * 31) + this.b.hashCode();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return "RequestedState(requestId=" + this.a + ", target=" + this.b + ")";
+    }
+}

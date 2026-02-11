@@ -1,0 +1,28 @@
+package defpackage;
+
+import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class eijc implements eija {
+    final AtomicReferenceFieldUpdater a = AtomicReferenceFieldUpdater.newUpdater(eije.class, eijb.class, "currentMetadata");
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.eija
+    public final eijb a(eije eijeVar) {
+        return (eijb) this.a.get(eijeVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.eija
+    public final boolean b(eije eijeVar, eijb eijbVar, eijb eijbVar2) {
+        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater;
+        do {
+            atomicReferenceFieldUpdater = this.a;
+            if (atomicReferenceFieldUpdater.compareAndSet(eijeVar, eijbVar, eijbVar2)) {
+                return true;
+            }
+        } while (atomicReferenceFieldUpdater.get(eijeVar) == eijbVar);
+        return false;
+    }
+}

@@ -1,0 +1,31 @@
+package defpackage;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+public final class smf implements Parcelable.Creator {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int iH = dclv.h(parcel);
+        int iF = 0;
+        while (parcel.dataPosition() < iH) {
+            int i = parcel.readInt();
+            if (dclv.d(i) != 1) {
+                dclv.C(parcel, i);
+            } else {
+                iF = dclv.f(parcel, i);
+            }
+        }
+        dclv.B(parcel, iH);
+        return new sme(iF);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new sme[i];
+    }
+}

@@ -1,0 +1,23 @@
+package defpackage;
+
+import android.view.View;
+import com.google.android.apps.messaging.R;
+import com.google.android.libraries.user.profile.photopicker.common.view.SquareImageView;
+import com.google.android.material.textview.MaterialTextView;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class edeh extends wv {
+    public static final /* synthetic */ int v = 0;
+    public final SquareImageView s;
+    public final MaterialTextView t;
+    public final View u;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public edeh(View view) {
+        super(view);
+        this.s = (SquareImageView) view.findViewById(R.id.photo_picker_cluster_image_view);
+        this.t = (MaterialTextView) view.findViewById(R.id.photo_picker_cluster_name);
+        this.u = view.findViewById(R.id.photo_picker_cluster_gradient);
+    }
+}

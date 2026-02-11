@@ -1,0 +1,51 @@
+package defpackage;
+
+import com.google.android.libraries.compose.ui.composable.HugoHostFragment;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dpde extends fcyz implements fdat {
+    int a;
+    final /* synthetic */ HugoHostFragment b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public dpde(HugoHostFragment hugoHostFragment, fcxy fcxyVar) {
+        super(2, fcxyVar);
+        this.b = hugoHostFragment;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fdat
+    public final /* bridge */ /* synthetic */ Object a(Object obj, Object obj2) {
+        return ((dpde) c((fdjx) obj, (fcxy) obj2)).b(fctx.a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyt
+    public final Object b(Object obj) throws Throwable {
+        fcyl fcylVar = fcyl.a;
+        int i = this.a;
+        fctl.b(obj);
+        if (i == 0) {
+            HugoHostFragment hugoHostFragment = this.b;
+            dpbq dpbqVar = hugoHostFragment.al;
+            if (dpbqVar == null) {
+                fdbq.c("hugoManager");
+                dpbqVar = null;
+            }
+            dpdd dpddVar = new dpdd(hugoHostFragment);
+            this.a = 1;
+            if (((dpcf) dpbqVar).k.a(dpddVar, this) == fcylVar) {
+                return fcylVar;
+            }
+        }
+        return fctx.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyt
+    public final fcxy c(Object obj, fcxy fcxyVar) {
+        return new dpde(this.b, fcxyVar);
+    }
+}

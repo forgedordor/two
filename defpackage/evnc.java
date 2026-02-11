@@ -1,0 +1,12 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class evnc implements evsy {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.evsy
+    public final /* bridge */ /* synthetic */ Object a(int i) {
+        evnq evnqVarB = evnq.b(i);
+        return evnqVarB == null ? evnq.ANDROID_PERMISSION_TYPE_UNSPECIFIED : evnqVarB;
+    }
+}

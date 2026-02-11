@@ -1,0 +1,25 @@
+package defpackage;
+
+import android.widget.TableLayout;
+import android.widget.TableRow;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class edqd {
+    public final TableLayout a;
+    public final int b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public edqd(TableLayout tableLayout, int i) {
+        this.a = tableLayout;
+        this.b = i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static TableRow.LayoutParams a() {
+        TableRow.LayoutParams layoutParams = new TableRow.LayoutParams();
+        layoutParams.width = 0;
+        layoutParams.weight = 1.0f;
+        return layoutParams;
+    }
+}

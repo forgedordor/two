@@ -1,0 +1,56 @@
+package defpackage;
+
+import java.util.Iterator;
+import java.util.Set;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class hvv<K, V> extends fcun<K> implements Set<K>, fdcs {
+    private final hvr a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public hvv(hvr hvrVar) {
+        this.a = hvrVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean add(K k) {
+        throw new UnsupportedOperationException();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcun
+    public final int c() {
+        return this.a.b();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final void clear() {
+        this.a.clear();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean contains(Object obj) {
+        return this.a.containsKey(obj);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
+    public final Iterator<K> iterator() {
+        return new hvw(this.a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean remove(Object obj) {
+        hvr hvrVar = this.a;
+        if (!hvrVar.containsKey(obj)) {
+            return false;
+        }
+        hvrVar.remove(obj);
+        return true;
+    }
+}

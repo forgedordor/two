@@ -1,0 +1,31 @@
+package defpackage;
+
+import j$.util.function.BiConsumer$CC;
+import java.util.concurrent.Executor;
+import java.util.function.BiConsumer;
+
+/* compiled from: PG */
+/* loaded from: classes8.dex */
+public final class cifl extends aivg {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public cifl(fcsu fcsuVar, cifj cifjVar, Executor executor) {
+        super(fcsuVar, cifjVar, executor);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.aivg
+    public final BiConsumer a() {
+        return new BiConsumer() { // from class: cifk
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // java.util.function.BiConsumer
+            public final void accept(Object obj, Object obj2) {
+                ((ellv) obj).mergeFrom((ellv) obj2);
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            public final /* synthetic */ BiConsumer andThen(BiConsumer biConsumer) {
+                return BiConsumer$CC.$default$andThen(this, biConsumer);
+            }
+        };
+    }
+}

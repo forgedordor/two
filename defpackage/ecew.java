@@ -1,0 +1,40 @@
+package defpackage;
+
+import android.accounts.Account;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class ecew {
+    public static final Account a = new Account("shared", "mobstore");
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static Account a(String str) {
+        if (d(str)) {
+            return a;
+        }
+        int iIndexOf = str.indexOf(58);
+        ecgq.a(iIndexOf >= 0, "Malformed account", new Object[0]);
+        return new Account(str.substring(iIndexOf + 1), str.substring(0, iIndexOf));
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static String b(Account account) {
+        ecgq.a(account.type.indexOf(58) == -1, "Account type contains ':'.", new Object[0]);
+        ecgq.a(account.type.indexOf(47) == -1, "Account type contains '/'.", new Object[0]);
+        ecgq.a(account.name.indexOf(47) == -1, "Account name contains '/'.", new Object[0]);
+        if (c(account)) {
+            return "shared";
+        }
+        return account.type + ":" + account.name;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static boolean c(Account account) {
+        return a.equals(account);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static boolean d(String str) {
+        return "shared".equals(str);
+    }
+}

@@ -1,0 +1,17 @@
+package defpackage;
+
+import java.util.concurrent.atomic.AtomicInteger;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class eksh extends ekse {
+    public static final ekrt a = new eksf();
+    public static final ThreadLocal b = new eksg();
+    final AtomicInteger e = new AtomicInteger();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ekse
+    public final void a() {
+        this.e.decrementAndGet();
+    }
+}

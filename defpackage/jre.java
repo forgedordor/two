@@ -1,0 +1,47 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class jre implements icv {
+    public static final jre a = new jre();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private jre() {
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.icv
+    public final float a() {
+        return 0.0f;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyh
+    public final <R> R fold(R r, fdat<? super R, ? super fcyf, ? extends R> fdatVar) {
+        return (R) fcye.a(this, r, fdatVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyf, defpackage.fcyh
+    public final <E extends fcyf> E get(fcyg<E> fcygVar) {
+        return (E) fcye.b(this, fcygVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyf
+    public final /* synthetic */ fcyg getKey() {
+        return icv.b;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyh
+    public final fcyh minusKey(fcyg<?> fcygVar) {
+        return fcye.c(this, fcygVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyh
+    public final fcyh plus(fcyh fcyhVar) {
+        return fcye.d(this, fcyhVar);
+    }
+}

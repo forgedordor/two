@@ -1,0 +1,61 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class elzs extends evsn implements evui {
+    public static final elzs a;
+    private static volatile evuo g;
+    public int b;
+    public String c = "";
+    public int d;
+    public elzl e;
+    public elzr f;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        elzs elzsVar = new elzs();
+        a = elzsVar;
+        evsn.registerDefaultInstance(elzs.class, elzsVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private elzs() {
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.evsn
+    protected final Object dynamicMethod(evsm evsmVar, Object obj, Object obj2) {
+        evuo evsgVar;
+        int iOrdinal = evsmVar.ordinal();
+        if (iOrdinal == 0) {
+            return (byte) 1;
+        }
+        if (iOrdinal == 2) {
+            return newMessageInfo(a, "\u0001\u0004\u0000\u0001\u0001\u0007\u0004\u0000\u0000\u0000\u0001ဈ\u0000\u0005ဉ\u0003\u0006ဉ\u0004\u0007င\u0002", new Object[]{"b", "c", "e", "f", "d"});
+        }
+        if (iOrdinal == 3) {
+            return new elzs();
+        }
+        if (iOrdinal == 4) {
+            return new elzh();
+        }
+        if (iOrdinal == 5) {
+            return a;
+        }
+        if (iOrdinal != 6) {
+            throw null;
+        }
+        evuo evuoVar = g;
+        if (evuoVar != null) {
+            return evuoVar;
+        }
+        synchronized (elzs.class) {
+            evsgVar = g;
+            if (evsgVar == null) {
+                evsgVar = new evsg(a);
+                g = evsgVar;
+            }
+        }
+        return evsgVar;
+    }
+}

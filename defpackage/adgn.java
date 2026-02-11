@@ -1,0 +1,23 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+final /* synthetic */ class adgn extends fdbb implements fdat {
+    public static final adgn a = new adgn();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public adgn() {
+        super(2, endl.class, "mergeFrom", "mergeFrom(Lcom/google/protobuf/GeneratedMessageLite;)Lcom/google/protobuf/GeneratedMessageLite$Builder;", 8);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fdat
+    public final /* bridge */ /* synthetic */ Object a(Object obj, Object obj2) {
+        endl endlVar = (endl) obj;
+        endm endmVar = (endm) obj2;
+        endlVar.getClass();
+        endmVar.getClass();
+        endlVar.mergeFrom((endl) endmVar);
+        return fctx.a;
+    }
+}

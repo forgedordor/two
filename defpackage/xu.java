@@ -1,0 +1,25 @@
+package defpackage;
+
+import android.support.v7.widget.SearchView;
+import android.view.inputmethod.InputMethodManager;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class xu implements Runnable {
+    final /* synthetic */ SearchView.SearchAutoComplete a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public xu(SearchView.SearchAutoComplete searchAutoComplete) {
+        this.a = searchAutoComplete;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.lang.Runnable
+    public final void run() {
+        SearchView.SearchAutoComplete searchAutoComplete = this.a;
+        if (searchAutoComplete.b) {
+            ((InputMethodManager) searchAutoComplete.getContext().getSystemService("input_method")).showSoftInput(searchAutoComplete, 0);
+            searchAutoComplete.b = false;
+        }
+    }
+}

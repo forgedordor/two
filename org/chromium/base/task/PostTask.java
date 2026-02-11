@@ -1,0 +1,63 @@
+package org.chromium.base.task;
+
+import android.os.Looper;
+import defpackage.ffyy;
+import defpackage.ffyz;
+import defpackage.ffzc;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+import java.util.concurrent.Executor;
+import org.chromium.base.ThreadUtils;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class PostTask {
+    public static volatile Executor d;
+    private static volatile boolean e;
+    public static final Object a = new Object();
+    public static List b = new ArrayList();
+    public static ffyy c = new ffyy();
+    private static final ffyz[] f = new ffyz[9];
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        for (int i = 0; i <= 5; i++) {
+            f[i] = new TaskRunnerImpl(i);
+        }
+        for (int i2 = 6; i2 <= 8; i2++) {
+            f[i2] = new ffzc(i2);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void a(int i, Runnable runnable) {
+        f[i].a(runnable);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void b(Runnable runnable) {
+        if (ThreadUtils.a().getLooper() == Looper.myLooper()) {
+            runnable.run();
+        } else {
+            a(7, runnable);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private static void onNativeSchedulerReady() {
+        List list;
+        if (e) {
+            return;
+        }
+        e = true;
+        synchronized (a) {
+            list = b;
+            b = null;
+        }
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            ((TaskRunnerImpl) it.next()).b();
+        }
+    }
+}

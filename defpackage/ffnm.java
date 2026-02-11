@@ -1,0 +1,52 @@
+package defpackage;
+
+import org.bouncycastle.asn1.ASN1EncodableVector;
+import org.bouncycastle.asn1.ASN1Integer;
+import org.bouncycastle.asn1.ASN1Object;
+import org.bouncycastle.asn1.ASN1Primitive;
+import org.bouncycastle.asn1.ASN1Sequence;
+import org.bouncycastle.asn1.DERSequence;
+import org.bouncycastle.asn1.x509.AlgorithmIdentifier;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class ffnm extends ASN1Object {
+    public final int a;
+    public final AlgorithmIdentifier b;
+    private final ASN1Integer c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ffnm(int i, AlgorithmIdentifier algorithmIdentifier) {
+        this.c = new ASN1Integer(0L);
+        this.a = i;
+        this.b = algorithmIdentifier;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static ffnm a(Object obj) {
+        if (obj instanceof ffnm) {
+            return (ffnm) obj;
+        }
+        if (obj != null) {
+            return new ffnm(ASN1Sequence.j(obj));
+        }
+        return null;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // org.bouncycastle.asn1.ASN1Object, org.bouncycastle.asn1.ASN1Encodable
+    public final ASN1Primitive p() {
+        ASN1EncodableVector aSN1EncodableVector = new ASN1EncodableVector();
+        aSN1EncodableVector.b(this.c);
+        aSN1EncodableVector.b(new ASN1Integer(this.a));
+        aSN1EncodableVector.b(this.b);
+        return new DERSequence(aSN1EncodableVector);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    private ffnm(ASN1Sequence aSN1Sequence) {
+        this.c = ASN1Integer.m(aSN1Sequence.h(0));
+        this.a = ASN1Integer.m(aSN1Sequence.h(1)).f();
+        this.b = AlgorithmIdentifier.a(aSN1Sequence.h(2));
+    }
+}

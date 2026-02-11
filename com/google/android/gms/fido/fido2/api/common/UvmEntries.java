@@ -1,0 +1,51 @@
+package com.google.android.gms.fido.fido2.api.common;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
+import defpackage.dclw;
+import defpackage.dczh;
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.List;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public class UvmEntries extends AbstractSafeParcelable {
+    public static final Parcelable.Creator<UvmEntries> CREATOR = new dczh();
+    public final List a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public UvmEntries(List list) {
+        this.a = list;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final boolean equals(Object obj) {
+        List list;
+        if (!(obj instanceof UvmEntries)) {
+            return false;
+        }
+        UvmEntries uvmEntries = (UvmEntries) obj;
+        List list2 = this.a;
+        if (list2 == null && uvmEntries.a == null) {
+            return true;
+        }
+        return list2 != null && (list = uvmEntries.a) != null && list2.containsAll(list) && list.containsAll(list2);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int hashCode() {
+        List list = this.a;
+        return Arrays.hashCode(new Object[]{list == null ? null : new HashSet(list)});
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        List list = this.a;
+        int iA = dclw.a(parcel);
+        dclw.n(parcel, 1, list, false);
+        dclw.c(parcel, iA);
+    }
+}

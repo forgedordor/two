@@ -1,0 +1,47 @@
+package defpackage;
+
+import android.os.Build;
+import android.view.View;
+import android.view.ViewTreeObserver;
+import java.util.Map;
+import java.util.WeakHashMap;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class lej implements ViewTreeObserver.OnGlobalLayoutListener, View.OnAttachStateChangeListener {
+    public final WeakHashMap a = new WeakHashMap();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void a(View view) {
+        view.getViewTreeObserver().addOnGlobalLayoutListener(this);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.view.ViewTreeObserver.OnGlobalLayoutListener
+    public final void onGlobalLayout() {
+        if (Build.VERSION.SDK_INT < 28) {
+            for (Map.Entry entry : this.a.entrySet()) {
+                View view = (View) entry.getKey();
+                boolean zBooleanValue = ((Boolean) entry.getValue()).booleanValue();
+                boolean z = false;
+                if (view.isShown() && view.getWindowVisibility() == 0) {
+                    z = true;
+                }
+                if (zBooleanValue != z) {
+                    ley.m(view, true != z ? 32 : 16);
+                    entry.setValue(Boolean.valueOf(z));
+                }
+            }
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewAttachedToWindow(View view) {
+        a(view);
+    }
+
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewDetachedFromWindow(View view) {
+    }
+}

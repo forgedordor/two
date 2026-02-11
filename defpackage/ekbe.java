@@ -1,0 +1,209 @@
+package defpackage;
+
+import java.util.AbstractCollection;
+import java.util.Collection;
+import java.util.ConcurrentModificationException;
+import java.util.Iterator;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+class ekbe extends AbstractCollection {
+    final Object a;
+    Collection b;
+    final ekbe c;
+    final Collection d;
+    final /* synthetic */ ekbi e;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ekbe(ekbi ekbiVar, Object obj, Collection collection, ekbe ekbeVar) {
+        this.e = ekbiVar;
+        this.a = obj;
+        this.b = collection;
+        this.c = ekbeVar;
+        this.d = ekbeVar == null ? null : ekbeVar.b;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final void a() {
+        ekbe ekbeVar = this.c;
+        if (ekbeVar != null) {
+            ekbeVar.a();
+            return;
+        }
+        ekbi ekbiVar = this.e;
+        ekbiVar.a.put(this.a, this.b);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final boolean add(Object obj) {
+        b();
+        boolean zIsEmpty = this.b.isEmpty();
+        boolean zAdd = this.b.add(obj);
+        if (zAdd) {
+            this.e.b++;
+            if (zIsEmpty) {
+                a();
+                return true;
+            }
+        }
+        return zAdd;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final boolean addAll(Collection collection) {
+        if (collection.isEmpty()) {
+            return false;
+        }
+        int size = size();
+        boolean zAddAll = this.b.addAll(collection);
+        if (!zAddAll) {
+            return zAddAll;
+        }
+        int size2 = this.b.size();
+        this.e.b += size2 - size;
+        if (size != 0) {
+            return zAddAll;
+        }
+        a();
+        return true;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final void b() {
+        ekbe ekbeVar = this.c;
+        if (ekbeVar != null) {
+            ekbeVar.b();
+            if (ekbeVar.b != this.d) {
+                throw new ConcurrentModificationException();
+            }
+            return;
+        }
+        if (this.b.isEmpty()) {
+            ekbi ekbiVar = this.e;
+            Collection collection = (Collection) ekbiVar.a.get(this.a);
+            if (collection != null) {
+                this.b = collection;
+            }
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final void c() {
+        ekbe ekbeVar = this.c;
+        if (ekbeVar != null) {
+            ekbeVar.c();
+        } else if (this.b.isEmpty()) {
+            ekbi ekbiVar = this.e;
+            ekbiVar.a.remove(this.a);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final void clear() {
+        int size = size();
+        if (size == 0) {
+            return;
+        }
+        this.b.clear();
+        this.e.b -= size;
+        c();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final boolean contains(Object obj) {
+        b();
+        return this.b.contains(obj);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final boolean containsAll(Collection<?> collection) {
+        b();
+        return this.b.containsAll(collection);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.Collection
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        b();
+        return this.b.equals(obj);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.Collection
+    public final int hashCode() {
+        b();
+        return this.b.hashCode();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable
+    public final Iterator iterator() {
+        b();
+        return new ekbd(this);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final boolean remove(Object obj) {
+        b();
+        boolean zRemove = this.b.remove(obj);
+        if (zRemove) {
+            ekbi ekbiVar = this.e;
+            ekbiVar.b--;
+            c();
+        }
+        return zRemove;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public boolean removeAll(Collection<?> collection) {
+        if (collection.isEmpty()) {
+            return false;
+        }
+        int size = size();
+        boolean zRemoveAll = this.b.removeAll(collection);
+        if (zRemoveAll) {
+            int size2 = this.b.size();
+            this.e.b += size2 - size;
+            c();
+        }
+        return zRemoveAll;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final boolean retainAll(Collection<?> collection) {
+        collection.getClass();
+        int size = size();
+        boolean zRetainAll = this.b.retainAll(collection);
+        if (zRetainAll) {
+            int size2 = this.b.size();
+            this.e.b += size2 - size;
+            c();
+        }
+        return zRetainAll;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final int size() {
+        b();
+        return this.b.size();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection
+    public final String toString() {
+        b();
+        return this.b.toString();
+    }
+}

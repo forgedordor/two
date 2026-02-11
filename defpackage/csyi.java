@@ -1,0 +1,14 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class csyi {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static int a(int i) {
+        int iA = elkp.a(i);
+        if (iA != 0) {
+            return iA;
+        }
+        return 1;
+    }
+}

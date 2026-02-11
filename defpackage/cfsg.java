@@ -1,0 +1,22 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes7.dex */
+public final class cfsg {
+    public static final fbod a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        fbog fbogVar = fbog.d;
+        a = new fbod("ProxyMetadata");
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static final cfsf a(fbog fbogVar) {
+        Object objB = a.b(fbogVar);
+        if (objB != null) {
+            return (cfsf) objB;
+        }
+        throw new IllegalArgumentException("ProxyMetadata is missing in the gRPC context.");
+    }
+}

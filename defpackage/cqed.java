@@ -1,0 +1,44 @@
+package defpackage;
+
+import android.view.View;
+import android.view.animation.Animation;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+final class cqed implements Animation.AnimationListener {
+    final /* synthetic */ int a;
+    final /* synthetic */ View b;
+    final /* synthetic */ Runnable c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public cqed(int i, View view, Runnable runnable) {
+        this.a = i;
+        this.b = view;
+        this.c = runnable;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.view.animation.Animation.AnimationListener
+    public final void onAnimationEnd(Animation animation) {
+        Runnable runnable = this.c;
+        if (runnable != null) {
+            cqdq.a.post(runnable);
+        }
+        int i = this.a;
+        if (i != 0) {
+            this.b.setVisibility(i);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.view.animation.Animation.AnimationListener
+    public final void onAnimationStart(Animation animation) {
+        if (this.a == 0) {
+            this.b.setVisibility(0);
+        }
+    }
+
+    @Override // android.view.animation.Animation.AnimationListener
+    public final void onAnimationRepeat(Animation animation) {
+    }
+}

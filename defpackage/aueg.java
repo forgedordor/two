@@ -1,0 +1,43 @@
+package defpackage;
+
+import j$.util.DesugarCollections;
+import java.util.List;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class aueg {
+    public final aued a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public aueg(aued auedVar) {
+        this.a = auedVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final /* synthetic */ auee a() {
+        evsn evsnVarBuild = this.a.build();
+        evsnVarBuild.getClass();
+        return (auee) evsnVarBuild;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final /* synthetic */ evwn b() {
+        List listUnmodifiableList = DesugarCollections.unmodifiableList(((auee) this.a.instance).c);
+        listUnmodifiableList.getClass();
+        return new evwn(listUnmodifiableList);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final /* synthetic */ evwn c() {
+        List listUnmodifiableList = DesugarCollections.unmodifiableList(((auee) this.a.instance).b);
+        listUnmodifiableList.getClass();
+        return new evwn(listUnmodifiableList);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final /* synthetic */ void d(evwn evwnVar, audc audcVar) {
+        evwnVar.getClass();
+        audcVar.getClass();
+        this.a.b(audcVar);
+    }
+}

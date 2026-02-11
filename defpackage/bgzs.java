@@ -1,0 +1,27 @@
+package defpackage;
+
+import java.util.function.Function;
+
+/* compiled from: PG */
+/* loaded from: classes7.dex */
+public final class bgzs extends dqws {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public bgzs(String[] strArr) {
+        super("conversation_to_participants LEFT JOIN participants ON (participants._id=conversation_to_participants.participant_id)", strArr, null, null, null, "$primary");
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX DEBUG: Method merged with bridge method: b()Ldqwl; */
+    @Override // defpackage.dqws
+    /* renamed from: a, reason: merged with bridge method [inline-methods] */
+    public final bgzr b() {
+        l();
+        return new bgzr(this.a.a());
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void c(Function function) {
+        String[] strArr = bgzx.a;
+        k(new bgzt((bgzw) function.apply(new bgzw())));
+    }
+}

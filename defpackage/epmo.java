@@ -1,0 +1,23 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public enum epmo {
+    DEVICE_ONBOARDING_MESSAGE,
+    PREWARM_MESSAGE,
+    PAYLOAD_NOT_SET;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static epmo a(int i) {
+        if (i == 0) {
+            return PAYLOAD_NOT_SET;
+        }
+        if (i == 11) {
+            return DEVICE_ONBOARDING_MESSAGE;
+        }
+        if (i != 12) {
+            return null;
+        }
+        return PREWARM_MESSAGE;
+    }
+}

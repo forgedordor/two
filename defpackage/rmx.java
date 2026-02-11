@@ -1,0 +1,40 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class rmx implements rlq {
+    public static final rew a = new rew("com.bumptech.glide.load.model.stream.HttpGlideUrlLoader.Timeout", 2500, rew.a);
+    private final rlo b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public rmx(rlo rloVar) {
+        this.b = rloVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.rlq
+    public final /* bridge */ /* synthetic */ rlp a(Object obj, int i, int i2, rex rexVar) {
+        rlo rloVar = this.b;
+        rlc rlcVar = (rlc) obj;
+        if (rloVar != null) {
+            rlc rlcVar2 = (rlc) rloVar.a(rlcVar, 0, 0);
+            if (rlcVar2 == null) {
+                rloVar.b(rlcVar, 0, 0, rlcVar);
+            } else {
+                rlcVar = rlcVar2;
+            }
+        }
+        return new rlp(rlcVar, new rfp(rlcVar, ((Integer) rexVar.b(a)).intValue()));
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.rlq
+    public final /* bridge */ /* synthetic */ boolean b(Object obj) {
+        return true;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    public rmx() {
+        this(null);
+    }
+}

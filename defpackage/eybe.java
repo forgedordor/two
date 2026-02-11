@@ -1,0 +1,61 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+public enum eybe implements evst {
+    DAY_OF_WEEK_UNSPECIFIED(0),
+    MONDAY(1),
+    TUESDAY(2),
+    WEDNESDAY(3),
+    THURSDAY(4),
+    FRIDAY(5),
+    SATURDAY(6),
+    SUNDAY(7),
+    UNRECOGNIZED(-1);
+
+    private final int k;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    eybe(int i) {
+        this.k = i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static eybe b(int i) {
+        switch (i) {
+            case 0:
+                return DAY_OF_WEEK_UNSPECIFIED;
+            case 1:
+                return MONDAY;
+            case 2:
+                return TUESDAY;
+            case 3:
+                return WEDNESDAY;
+            case 4:
+                return THURSDAY;
+            case 5:
+                return FRIDAY;
+            case 6:
+                return SATURDAY;
+            case 7:
+                return SUNDAY;
+            default:
+                return null;
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.evst
+    public final int a() {
+        if (this != UNRECOGNIZED) {
+            return this.k;
+        }
+        throw new IllegalArgumentException("Can't get the number of an unknown enum value.");
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.lang.Enum
+    public final String toString() {
+        return Integer.toString(this.k);
+    }
+}

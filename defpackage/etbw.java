@@ -1,0 +1,23 @@
+package defpackage;
+
+import java.io.IOException;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class etbw extends esyv {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.esyv
+    public final /* bridge */ /* synthetic */ Object a(etdb etdbVar) {
+        if (etdbVar.t() != 9) {
+            return new etad(etdbVar.j());
+        }
+        etdbVar.p();
+        return null;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.esyv
+    public final /* synthetic */ void b(etdd etddVar, Object obj) throws IOException {
+        etddVar.l((etad) obj);
+    }
+}

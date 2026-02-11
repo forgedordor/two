@@ -1,0 +1,28 @@
+package defpackage;
+
+import java.util.ArrayList;
+import java.util.List;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class euoj {
+    public final List a;
+    public final List b;
+    public final List c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public euoj(euoh euohVar, List list) {
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(euohVar);
+        this.a = new ArrayList();
+        this.b = arrayList;
+        this.c = list;
+    }
+
+    public euoj(List list, List list2) {
+        ArrayList arrayList = new ArrayList();
+        this.a = list;
+        this.b = arrayList;
+        this.c = list2;
+    }
+}

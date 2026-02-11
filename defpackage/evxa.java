@@ -1,0 +1,22 @@
+package defpackage;
+
+import j$.util.DesugarTimeZone;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+import java.util.GregorianCalendar;
+import java.util.Locale;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class evxa extends ThreadLocal {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.lang.ThreadLocal
+    protected final /* synthetic */ Object initialValue() {
+        evvp evvpVar = evxc.a;
+        SimpleDateFormat simpleDateFormat = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss", Locale.ENGLISH);
+        GregorianCalendar gregorianCalendar = new GregorianCalendar(DesugarTimeZone.getTimeZone("UTC"));
+        gregorianCalendar.setGregorianChange(new Date(Long.MIN_VALUE));
+        simpleDateFormat.setCalendar(gregorianCalendar);
+        return simpleDateFormat;
+    }
+}

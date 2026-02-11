@@ -1,0 +1,18 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public final class cszr {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static String a(denz denzVar, String str) {
+        String strE = denzVar.e(str);
+        strE.getClass();
+        return strE;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static String b(denz denzVar, String str) {
+        String strE = denzVar.e(str);
+        return strE == null ? "" : strE;
+    }
+}

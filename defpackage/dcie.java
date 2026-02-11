@@ -1,0 +1,20 @@
+package defpackage;
+
+import com.google.android.gms.common.internal.MethodInvocation;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+final class dcie {
+    final MethodInvocation a;
+    final int b;
+    final long c;
+    final int d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dcie(MethodInvocation methodInvocation, int i, long j, int i2) {
+        this.a = methodInvocation;
+        this.b = i;
+        this.c = j;
+        this.d = i2;
+    }
+}

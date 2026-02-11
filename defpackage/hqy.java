@@ -1,0 +1,11 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class hqy {
+    public static final hqy a = new hqy();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private hqy() {
+    }
+}

@@ -1,0 +1,59 @@
+package defpackage;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.ArrayList;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class fu implements Parcelable {
+    public static final Parcelable.Creator<fu> CREATOR = new ft();
+    ArrayList a;
+    ArrayList b;
+    ci[] c;
+    int d;
+    String e;
+    ArrayList f;
+    ArrayList g;
+    ArrayList h;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public fu() {
+        this.e = null;
+        this.f = new ArrayList();
+        this.g = new ArrayList();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeStringList(this.a);
+        parcel.writeStringList(this.b);
+        parcel.writeTypedArray(this.c, i);
+        parcel.writeInt(this.d);
+        parcel.writeString(this.e);
+        parcel.writeStringList(this.f);
+        parcel.writeTypedList(this.g);
+        parcel.writeTypedList(this.h);
+    }
+
+    public fu(Parcel parcel) {
+        this.e = null;
+        this.f = new ArrayList();
+        this.g = new ArrayList();
+        this.a = parcel.createStringArrayList();
+        this.b = parcel.createStringArrayList();
+        this.c = (ci[]) parcel.createTypedArray(ci.CREATOR);
+        this.d = parcel.readInt();
+        this.e = parcel.readString();
+        this.f = parcel.createStringArrayList();
+        this.g = parcel.createTypedArrayList(ck.CREATOR);
+        this.h = parcel.createTypedArrayList(fk.CREATOR);
+    }
+}

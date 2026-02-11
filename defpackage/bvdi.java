@@ -1,0 +1,39 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes7.dex */
+public final class bvdi {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static String a(int i) {
+        if (i == 0) {
+            return "one on one";
+        }
+        if (i == 1) {
+            return "group xms";
+        }
+        if (i == 2) {
+            return "group rcs";
+        }
+        throw new IllegalArgumentException(a.e(i, "invalid conversation type (", ")"));
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static boolean b(int i) {
+        return i == 2 || i == 1;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static boolean c(int i) {
+        return i == 0;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static boolean d(int i) {
+        return i == 2;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static boolean e(int i) {
+        return i == 1;
+    }
+}

@@ -1,0 +1,31 @@
+package defpackage;
+
+import java.util.Iterator;
+import java.util.List;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class ekiq extends ekeh {
+    final /* synthetic */ Iterable a;
+    final /* synthetic */ int b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ekiq(Iterable iterable, int i) {
+        this.a = iterable;
+        this.b = i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.lang.Iterable
+    public final Iterator iterator() {
+        Iterable iterable = this.a;
+        if (iterable instanceof List) {
+            List list = (List) iterable;
+            return list.subList(Math.min(list.size(), this.b), list.size()).iterator();
+        }
+        int i = this.b;
+        Iterator it = iterable.iterator();
+        ekjc.a(it, i);
+        return new ekip(it);
+    }
+}

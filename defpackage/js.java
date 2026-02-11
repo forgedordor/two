@@ -1,0 +1,35 @@
+package defpackage;
+
+import android.content.Context;
+import android.content.IntentFilter;
+import android.content.pm.PackageManager;
+import android.os.PowerManager;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class js extends ju {
+    public final PowerManager a;
+    final /* synthetic */ jz b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public js(jz jzVar, Context context) {
+        super(jzVar);
+        this.b = jzVar;
+        this.a = (PowerManager) context.getApplicationContext().getSystemService("power");
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ju
+    public final IntentFilter a() {
+        IntentFilter intentFilter = new IntentFilter();
+        intentFilter.addAction("android.os.action.POWER_SAVE_MODE_CHANGED");
+        return intentFilter;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ju
+    public final void b() throws PackageManager.NameNotFoundException {
+        this.b.p();
+    }
+}

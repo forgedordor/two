@@ -1,0 +1,44 @@
+package defpackage;
+
+import java.net.InetAddress;
+import java.net.Socket;
+import javax.net.SocketFactory;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class eber extends SocketFactory {
+    final /* synthetic */ SocketFactory a;
+    final /* synthetic */ ebev b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public eber(ebev ebevVar, SocketFactory socketFactory) {
+        this.a = socketFactory;
+        this.b = ebevVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // javax.net.SocketFactory
+    public final Socket createSocket() {
+        return this.b.i(this.a.createSocket());
+    }
+
+    @Override // javax.net.SocketFactory
+    public final Socket createSocket(String str, int i) {
+        return this.b.i(this.a.createSocket(str, i));
+    }
+
+    @Override // javax.net.SocketFactory
+    public final Socket createSocket(String str, int i, InetAddress inetAddress, int i2) {
+        return this.b.i(this.a.createSocket(str, i, inetAddress, i2));
+    }
+
+    @Override // javax.net.SocketFactory
+    public final Socket createSocket(InetAddress inetAddress, int i) {
+        return this.b.i(this.a.createSocket(inetAddress, i));
+    }
+
+    @Override // javax.net.SocketFactory
+    public final Socket createSocket(InetAddress inetAddress, int i, InetAddress inetAddress2, int i2) {
+        return this.b.i(this.a.createSocket(inetAddress, i, inetAddress2, i2));
+    }
+}

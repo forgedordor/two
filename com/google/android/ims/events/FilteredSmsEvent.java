@@ -1,0 +1,49 @@
+package com.google.android.ims.events;
+
+import android.os.Parcel;
+import com.google.android.ims.rcsservice.events.Event;
+import defpackage.ejwk;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public class FilteredSmsEvent extends Event {
+    private String a;
+    private int b;
+    private String c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public FilteredSmsEvent(Parcel parcel) {
+        a(parcel);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.android.ims.rcsservice.events.Event
+    public final void a(Parcel parcel) {
+        super.a(parcel);
+        this.a = ejwk.b(parcel.readString());
+        this.b = parcel.readInt();
+        this.c = ejwk.b(parcel.readString());
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.android.ims.rcsservice.events.Event
+    protected final void b(Parcel parcel) {
+        parcel.writeString(getClass().getName());
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.android.ims.rcsservice.events.Event, android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        super.writeToParcel(parcel, i);
+        parcel.writeString(this.a);
+        parcel.writeInt(this.b);
+        parcel.writeString(this.c);
+    }
+
+    public FilteredSmsEvent(String str, int i, String str2) {
+        super(80001, 0L, 0L);
+        this.a = str;
+        this.b = i;
+        this.c = str2;
+    }
+}

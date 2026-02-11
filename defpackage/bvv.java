@@ -1,0 +1,34 @@
+package defpackage;
+
+import java.util.UUID;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class bvv extends bkm {
+    public int a;
+    private final String b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public bvv(bir birVar) {
+        super(birVar);
+        this.b = "virtual-" + birVar.l() + "-" + UUID.randomUUID().toString();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.bkm, defpackage.azd
+    public final int b() {
+        return c(0);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.bkm, defpackage.azd
+    public final int c(int i) {
+        return boy.b(super.c(i) - this.a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.bkm, defpackage.bir
+    public final String l() {
+        return this.b;
+    }
+}

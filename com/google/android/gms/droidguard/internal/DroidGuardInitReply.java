@@ -1,0 +1,34 @@
+package com.google.android.gms.droidguard.internal;
+
+import android.os.Parcel;
+import android.os.ParcelFileDescriptor;
+import android.os.Parcelable;
+import defpackage.dcqf;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public class DroidGuardInitReply implements Parcelable {
+    public static final Parcelable.Creator<DroidGuardInitReply> CREATOR = new dcqf();
+    public final ParcelFileDescriptor a;
+    public final Parcelable b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public DroidGuardInitReply(ParcelFileDescriptor parcelFileDescriptor, Parcelable parcelable) {
+        this.a = parcelFileDescriptor;
+        this.b = parcelable;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        Parcelable parcelable = this.b;
+        return (parcelable != null ? parcelable.describeContents() : 0) | (this.a != null ? 1 : 0);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeParcelable(this.a, i);
+        parcel.writeParcelable(this.b, i);
+    }
+}

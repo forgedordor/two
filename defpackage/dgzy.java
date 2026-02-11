@@ -1,0 +1,25 @@
+package defpackage;
+
+import java.text.ParseException;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dgzy {
+    public boolean a = false;
+    private long c = 0;
+    public long b = 0;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void a(String str) {
+        try {
+            this.c = dhif.a(str) / 1000;
+        } catch (ParseException unused) {
+            this.c = System.currentTimeMillis() / 1000;
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return "Active: " + this.a + ", refresh time " + this.b + ", last active " + this.c;
+    }
+}

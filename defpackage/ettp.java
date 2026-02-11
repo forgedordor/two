@@ -1,0 +1,22 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class ettp extends evsf implements evui {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ettp() {
+        super(ettq.a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void a(String str) {
+        copyOnWrite();
+        ettq ettqVar = (ettq) this.instance;
+        ettq ettqVar2 = ettq.a;
+        evtg evtgVar = ettqVar.b;
+        if (!evtgVar.c()) {
+            ettqVar.b = evsn.mutableCopy(evtgVar);
+        }
+        ettqVar.b.add(str);
+    }
+}

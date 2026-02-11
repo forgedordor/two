@@ -1,0 +1,26 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+final class fcot implements fcgy {
+    final /* synthetic */ fcox a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public fcot(fcox fcoxVar) {
+        this.a = fcoxVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcgy
+    public final int a() {
+        int i = this.a.n;
+        int i2 = i - 1;
+        if (i == 0) {
+            throw null;
+        }
+        if (i2 == 0) {
+            return 443;
+        }
+        throw new AssertionError(fcos.a(1).concat(" not handled"));
+    }
+}

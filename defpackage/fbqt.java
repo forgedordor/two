@@ -1,0 +1,67 @@
+package defpackage;
+
+import j$.util.DesugarCollections;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.LinkedHashSet;
+import java.util.List;
+import java.util.logging.Level;
+import java.util.logging.Logger;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class fbqt {
+    private static final Logger a = Logger.getLogger(fbqt.class.getName());
+    private static fbqt b;
+    private final LinkedHashSet c = new LinkedHashSet();
+    private List d = Collections.EMPTY_LIST;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static synchronized fbqt a() {
+        if (b == null) {
+            ArrayList arrayList = new ArrayList();
+            try {
+                arrayList.add(Class.forName("fcoy"));
+            } catch (ClassNotFoundException e) {
+                a.logp(Level.FINE, "io.grpc.ManagedChannelRegistry", "getHardCodedClasses", "Unable to find OkHttpChannelProvider", (Throwable) e);
+            }
+            try {
+                arrayList.add(Class.forName("io.grpc.netty.NettyChannelProvider"));
+            } catch (ClassNotFoundException e2) {
+                a.logp(Level.FINE, "io.grpc.ManagedChannelRegistry", "getHardCodedClasses", "Unable to find NettyChannelProvider", (Throwable) e2);
+            }
+            try {
+                arrayList.add(Class.forName("io.grpc.netty.UdsNettyChannelProvider"));
+            } catch (ClassNotFoundException e3) {
+                a.logp(Level.FINE, "io.grpc.ManagedChannelRegistry", "getHardCodedClasses", "Unable to find UdsNettyChannelProvider", (Throwable) e3);
+            }
+            List<fbqq> listA = fbtb.a(fbqq.class, DesugarCollections.unmodifiableList(arrayList), fbqq.class.getClassLoader(), new fbqs());
+            b = new fbqt();
+            for (fbqq fbqqVar : listA) {
+                a.logp(Level.FINE, "io.grpc.ManagedChannelRegistry", "getDefaultRegistry", "Service loader found ".concat(String.valueOf(String.valueOf(fbqqVar))));
+                b.c(fbqqVar);
+            }
+            b.d();
+        }
+        return b;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private final synchronized void c(fbqq fbqqVar) {
+        fbqqVar.c();
+        ejwl.b(true, "isAvailable() returned false");
+        this.c.add(fbqqVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private final synchronized void d() {
+        ArrayList arrayList = new ArrayList(this.c);
+        Collections.sort(arrayList, Collections.reverseOrder(new fbqr()));
+        this.d = DesugarCollections.unmodifiableList(arrayList);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final synchronized List b() {
+        return this.d;
+    }
+}

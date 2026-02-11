@@ -1,0 +1,21 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes8.dex */
+public final class cmof {
+    private final fcsu a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public cmof(fcsu fcsuVar, fcsu fcsuVar2) {
+        fcsuVar.getClass();
+        fcsuVar2.getClass();
+        this.a = fcsuVar2;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final cmoc a() {
+        cnrp cnrpVar = (cnrp) this.a.b();
+        cnrpVar.getClass();
+        return new cmoc(cnrpVar);
+    }
+}

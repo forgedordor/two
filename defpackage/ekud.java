@@ -1,0 +1,15 @@
+package defpackage;
+
+import java.util.logging.Level;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class ekud implements ekue {
+    private final int a = 2;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ekue
+    public final ekta a(String str) {
+        return new ekus(str, 2, Level.ALL, true, ekut.a, ekut.b);
+    }
+}

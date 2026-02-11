@@ -1,0 +1,133 @@
+package defpackage;
+
+import android.graphics.Bitmap;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dwhc extends dwhe {
+    private String a;
+    private String b;
+    private String c;
+    private String d;
+    private String e;
+    private String f;
+    private ejwi g;
+    private ejwi h;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dwhc() {
+        ejud ejudVar = ejud.a;
+        this.g = ejudVar;
+        this.h = ejudVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dwhe
+    public final dwhf a() {
+        if (this.a != null && this.b != null && this.c != null && this.d != null && this.e != null && this.f != null) {
+            return new dwhd(this.a, this.b, this.c, this.d, this.e, this.f, this.g, this.h);
+        }
+        StringBuilder sb = new StringBuilder();
+        if (this.a == null) {
+            sb.append(" messageText");
+        }
+        if (this.b == null) {
+            sb.append(" title");
+        }
+        if (this.c == null) {
+            sb.append(" description");
+        }
+        if (this.d == null) {
+            sb.append(" imageUrl");
+        }
+        if (this.e == null) {
+            sb.append(" domain");
+        }
+        if (this.f == null) {
+            sb.append(" canonicalUrl");
+        }
+        throw new IllegalStateException("Missing required properties:".concat(sb.toString()));
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dwhe
+    public final void b(String str) {
+        if (str == null) {
+            throw new NullPointerException("Null canonicalUrl");
+        }
+        this.f = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dwhe
+    public final void c(String str) {
+        if (str == null) {
+            throw new NullPointerException("Null description");
+        }
+        this.c = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dwhe
+    public final void d(String str) {
+        if (str == null) {
+            throw new NullPointerException("Null domain");
+        }
+        this.e = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dwhe
+    public final void e(long j) {
+        this.h = ejwi.j(Long.valueOf(j));
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dwhe
+    public final void f(Bitmap bitmap) {
+        this.g = ejwi.j(bitmap);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dwhe
+    public final void g(String str) {
+        if (str == null) {
+            throw new NullPointerException("Null imageUrl");
+        }
+        this.d = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dwhe
+    public final void h(String str) {
+        if (str == null) {
+            throw new NullPointerException("Null messageText");
+        }
+        this.a = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dwhe
+    public final void i(String str) {
+        if (str == null) {
+            throw new NullPointerException("Null title");
+        }
+        this.b = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    public dwhc(dwhf dwhfVar) {
+        ejud ejudVar = ejud.a;
+        this.g = ejudVar;
+        this.h = ejudVar;
+        dwhd dwhdVar = (dwhd) dwhfVar;
+        this.a = dwhdVar.a;
+        this.b = dwhdVar.b;
+        this.c = dwhdVar.c;
+        this.d = dwhdVar.d;
+        this.e = dwhdVar.e;
+        this.f = dwhdVar.f;
+        this.g = dwhdVar.g;
+        this.h = dwhdVar.h;
+    }
+}

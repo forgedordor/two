@@ -1,0 +1,17 @@
+package defpackage;
+
+import com.google.android.rcs.client.messaging.data.Conversation;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+final class dftf extends eooi {
+    public final dgzn a;
+    public final Conversation b;
+    public final dgym c = new dfte(this);
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dftf(dgzn dgznVar, Conversation conversation) {
+        this.a = dgznVar;
+        this.b = conversation;
+    }
+}

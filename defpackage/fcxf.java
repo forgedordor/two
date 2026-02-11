@@ -1,0 +1,102 @@
+package defpackage;
+
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.Map;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class fcxf<K, V> extends fcws<Map.Entry<K, V>, K, V> {
+    private final fcxe a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public fcxf(fcxe fcxeVar) {
+        this.a = fcxeVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcws
+    public final boolean a(Map.Entry entry) {
+        return this.a.i(entry);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final /* bridge */ /* synthetic */ boolean add(Object obj) {
+        ((Map.Entry) obj).getClass();
+        throw new UnsupportedOperationException();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean addAll(Collection<? extends Map.Entry<K, V>> collection) {
+        collection.getClass();
+        throw new UnsupportedOperationException();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcws
+    public final boolean b(Map.Entry entry) {
+        entry.getClass();
+        fcxe fcxeVar = this.a;
+        fcxeVar.f();
+        int iB = fcxeVar.b(entry.getKey());
+        if (iB < 0) {
+            return false;
+        }
+        Object[] objArr = fcxeVar.c;
+        objArr.getClass();
+        if (!fdbq.f(objArr[iB], entry.getValue())) {
+            return false;
+        }
+        fcxeVar.g(iB);
+        return true;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcun
+    public final int c() {
+        return this.a.g;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final void clear() {
+        this.a.clear();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean containsAll(Collection<?> collection) {
+        collection.getClass();
+        return this.a.h(collection);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean isEmpty() {
+        return this.a.isEmpty();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
+    public final Iterator<Map.Entry<K, V>> iterator() {
+        return new fcwz(this.a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractSet, java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean removeAll(Collection<?> collection) {
+        collection.getClass();
+        this.a.f();
+        return super.removeAll(collection);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean retainAll(Collection<?> collection) {
+        collection.getClass();
+        this.a.f();
+        return super.retainAll(collection);
+    }
+}

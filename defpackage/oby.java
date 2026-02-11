@@ -1,0 +1,41 @@
+package defpackage;
+
+import android.content.Context;
+import android.media.metrics.EditingEndedEvent;
+import android.media.metrics.EditingSession;
+import android.media.metrics.MediaMetricsManager;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class oby implements AutoCloseable {
+    public EditingSession a;
+    private boolean b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public oby(Context context) {
+        MediaMetricsManager mediaMetricsManagerM570m = kvh$$ExternalSyntheticApiModelOutline1.m570m(context.getSystemService("media_metrics"));
+        if (mediaMetricsManagerM570m != null) {
+            this.a = mediaMetricsManagerM570m.createEditingSession();
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void a(EditingEndedEvent editingEndedEvent) {
+        EditingSession editingSession;
+        if (this.b || (editingSession = this.a) == null) {
+            return;
+        }
+        editingSession.reportEditingEndedEvent(editingEndedEvent);
+        this.b = true;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.lang.AutoCloseable
+    public final void close() {
+        EditingSession editingSession = this.a;
+        if (editingSession != null) {
+            editingSession.close();
+            this.a = null;
+        }
+    }
+}

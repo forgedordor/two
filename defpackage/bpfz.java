@@ -1,0 +1,237 @@
+package defpackage;
+
+import android.net.Uri;
+import j$.time.Instant;
+import j$.util.function.Consumer$CC;
+import j$.util.function.Function$CC;
+import java.util.function.Consumer;
+import java.util.function.Function;
+import java.util.function.Supplier;
+
+/* compiled from: PG */
+/* loaded from: classes7.dex */
+public class bpfz extends dqpg {
+    public basd a;
+    public byte[] b;
+    public byte[] c;
+    public int d;
+    public byte[] e;
+    public byte[] f;
+    public int g;
+    public Instant h;
+    public Uri i;
+    public String j;
+    public byte[] k;
+    public byte[] l;
+    public String m;
+    public Instant n;
+    public String o;
+    public String p;
+    public String q;
+    public epwa r;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public bpfz() {
+        super(bpio.e());
+        this.a = basd.a;
+        this.h = bart.b(0L);
+        this.n = Instant.EPOCH;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final bpfv a() {
+        return b(new Supplier() { // from class: bpfy
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // java.util.function.Supplier
+            public final Object get() {
+                return new bpfw();
+            }
+        });
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final bpfv b(Supplier supplier) {
+        bpfv bpfvVar = (bpfv) supplier.get();
+        bpfvVar.aD(aB());
+        bpfvVar.a = this.a;
+        bpfvVar.b = this.b;
+        bpfvVar.c = this.c;
+        bpfvVar.d = this.d;
+        bpfvVar.e = this.e;
+        bpfvVar.f = this.f;
+        bpfvVar.g = this.g;
+        bpfvVar.h = this.h;
+        bpfvVar.i = this.i;
+        bpfvVar.j = this.j;
+        bpfvVar.k = this.k;
+        bpfvVar.l = this.l;
+        bpfvVar.m = this.m;
+        bpfvVar.n = this.n;
+        bpfvVar.o = this.o;
+        bpfvVar.p = this.p;
+        bpfvVar.q = this.q;
+        bpfvVar.r = this.r;
+        bpfvVar.cM = aC();
+        return bpfvVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Deprecated
+    public final void c() {
+        bpfv bpfvVarB = b(new Supplier() { // from class: bpfx
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // java.util.function.Supplier
+            public final Object get() {
+                return new bpfw();
+            }
+        });
+        final dqsy dqsyVarB = bpio.b();
+        dqru.b(bpio.b(), "etouffee_rcs_metadata", bpfvVarB, new Function() { // from class: bpfs
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // java.util.function.Function
+            /* renamed from: andThen */
+            public final /* synthetic */ Function mo536andThen(Function function) {
+                return Function$CC.$default$andThen(this, function);
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // java.util.function.Function
+            public final Object apply(Object obj) {
+                return Long.valueOf(dqsyVarB.O("etouffee_rcs_metadata", (dqst) obj));
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            public final /* synthetic */ Function compose(Function function) {
+                return Function$CC.$default$compose(this, function);
+            }
+        }, new Consumer() { // from class: bpft
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // java.util.function.Consumer
+            public final void accept(Object obj) {
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            public final /* synthetic */ Consumer andThen(Consumer consumer) {
+                return Consumer$CC.$default$andThen(this, consumer);
+            }
+        });
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void d(byte[] bArr) {
+        aE(5);
+        this.f = bArr;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void e(byte[] bArr) {
+        aE(4);
+        this.e = bArr;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void f(int i) {
+        aE(6);
+        this.g = i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void g(Uri uri) {
+        int i = this.aB;
+        if (i < 35060) {
+            dqru.x("attachment_uri", i);
+        }
+        aE(8);
+        this.i = uri;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void h(Instant instant) {
+        aE(7);
+        this.h = instant;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void i(byte[] bArr) {
+        int i = this.aB;
+        if (i < 37020) {
+            dqru.x("custom_delivery_receipt_content", i);
+        }
+        aE(10);
+        this.k = bArr;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void j(String str) {
+        int i = this.aB;
+        if (i < 37020) {
+            dqru.x("custom_delivery_receipt_mime_type", i);
+        }
+        aE(9);
+        this.j = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void k(epwa epwaVar) {
+        int i = this.aB;
+        if (i < 60700) {
+            dqru.x("mls_file_info", i);
+        }
+        aE(17);
+        this.r = epwaVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void l(String str) {
+        int i = this.aB;
+        if (i < 56020) {
+            dqru.x("plaintext_attachment_content_type", i);
+        }
+        aE(15);
+        this.p = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void m(String str) {
+        int i = this.aB;
+        if (i < 56020) {
+            dqru.x("plaintext_attachment_name", i);
+        }
+        aE(14);
+        this.o = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void n(String str) {
+        int i = this.aB;
+        if (i < 56020) {
+            dqru.x("plaintext_thumbnail_content_type", i);
+        }
+        aE(16);
+        this.q = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void o(byte[] bArr) {
+        aE(2);
+        this.c = bArr;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void p(byte[] bArr) {
+        aE(1);
+        this.b = bArr;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void q(int i) {
+        aE(3);
+        this.d = i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void r(basd basdVar) {
+        aE(0);
+        this.a = basdVar;
+    }
+}

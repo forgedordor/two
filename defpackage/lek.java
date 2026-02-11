@@ -1,0 +1,68 @@
+package defpackage;
+
+import android.os.Build;
+import android.view.View;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public abstract class lek {
+    private final int a;
+    private final Class b;
+    private final int c;
+    private final int d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public lek(int i, Class cls, int i2, int i3) {
+        this.a = i;
+        this.b = cls;
+        this.d = i2;
+        this.c = i3;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static final boolean f(Boolean bool, Boolean bool2) {
+        return (bool != null && bool.booleanValue()) == (bool2 != null && bool2.booleanValue());
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private final boolean g() {
+        return Build.VERSION.SDK_INT >= this.c;
+    }
+
+    public abstract Object a(View view);
+
+    public abstract void b(View view, Object obj);
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public boolean c(Object obj, Object obj2) {
+        throw null;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final Object d(View view) {
+        if (g()) {
+            return a(view);
+        }
+        Object tag = view.getTag(this.a);
+        if (this.b.isInstance(tag)) {
+            return tag;
+        }
+        return null;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void e(View view, Object obj) {
+        if (g()) {
+            b(view, obj);
+        } else if (c(d(view), obj)) {
+            ley.l(view);
+            view.setTag(this.a, obj);
+            ley.m(view, this.d);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    public lek(int i, Class cls) {
+        this(i, cls, 0, 28);
+    }
+}

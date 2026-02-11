@@ -1,0 +1,27 @@
+package defpackage;
+
+import android.graphics.Outline;
+import android.graphics.RectF;
+import android.view.View;
+import android.view.ViewOutlineProvider;
+import com.google.android.libraries.onegoogle.popovercontainer.ExpandableDialogView;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dzbx extends ViewOutlineProvider {
+    final /* synthetic */ ExpandableDialogView a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dzbx(ExpandableDialogView expandableDialogView) {
+        this.a = expandableDialogView;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.view.ViewOutlineProvider
+    public final void getOutline(View view, Outline outline) {
+        ExpandableDialogView expandableDialogView = this.a;
+        float fA = 1.0f - expandableDialogView.a();
+        RectF rectF = expandableDialogView.c;
+        outline.setRoundRect(Math.round(rectF.left), Math.round(rectF.top), Math.round(rectF.right), Math.round(rectF.bottom), expandableDialogView.b * fA);
+    }
+}

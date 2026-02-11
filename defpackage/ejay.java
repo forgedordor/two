@@ -1,0 +1,15 @@
+package defpackage;
+
+import j$.time.Duration;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public class ejay {
+    public ejas a;
+    public final Duration b = ejbe.d;
+    public final Duration c = ejbe.c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    protected ejay() {
+    }
+}

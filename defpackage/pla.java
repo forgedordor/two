@@ -1,0 +1,27 @@
+package defpackage;
+
+import android.view.animation.Animation;
+import android.view.animation.Transformation;
+import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class pla extends Animation {
+    final /* synthetic */ int a;
+    final /* synthetic */ int b;
+    final /* synthetic */ SwipeRefreshLayout c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public pla(SwipeRefreshLayout swipeRefreshLayout, int i, int i2) {
+        this.c = swipeRefreshLayout;
+        this.a = i;
+        this.b = i2;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.view.animation.Animation
+    public final void applyTransformation(float f, Transformation transformation) {
+        int i = this.b;
+        this.c.h.setAlpha((int) (this.a + ((i - r0) * f)));
+    }
+}

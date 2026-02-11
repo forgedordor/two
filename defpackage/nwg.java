@@ -1,0 +1,18 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class nwg {
+    public final int a;
+    public final boolean b;
+    public final byte[] c;
+    public final byte[] d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public nwg(int i, boolean z, byte[] bArr, byte[] bArr2) {
+        this.a = i;
+        this.b = z;
+        this.c = bArr;
+        this.d = bArr2;
+    }
+}

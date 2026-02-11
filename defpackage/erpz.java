@@ -1,0 +1,44 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class erpz extends erqu {
+    public final erqb a;
+    public final erwo b;
+    public final erwo c;
+    public final erwo d;
+    public final erwo e;
+    public final erwo f;
+    public final erwo g;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public erpz(erqb erqbVar, erwo erwoVar, erwo erwoVar2, erwo erwoVar3, erwo erwoVar4, erwo erwoVar5, erwo erwoVar6) {
+        this.a = erqbVar;
+        this.c = erwoVar;
+        this.d = erwoVar2;
+        this.b = erwoVar3;
+        this.e = erwoVar4;
+        this.f = erwoVar5;
+        this.g = erwoVar6;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.erqu, defpackage.eqsu
+    public final /* synthetic */ eqsg c() {
+        return this.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX DEBUG: Method merged with bridge method: a()Leqst; */
+    @Override // defpackage.erqu, defpackage.eqsg
+    /* renamed from: d, reason: merged with bridge method [inline-methods] */
+    public final erpx a() {
+        return this.a.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.erqu
+    public final /* synthetic */ erqv e() {
+        return this.a;
+    }
+}

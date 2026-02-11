@@ -1,0 +1,80 @@
+package defpackage;
+
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.BaseAdapter;
+import com.google.android.apps.messaging.R;
+import java.util.ArrayList;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class nx extends BaseAdapter {
+    final /* synthetic */ ny a;
+    private int b = -1;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public nx(ny nyVar) {
+        this.a = nyVar;
+        b();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX DEBUG: Method merged with bridge method: getItem(I)Ljava/lang/Object; */
+    @Override // android.widget.Adapter
+    /* renamed from: a, reason: merged with bridge method [inline-methods] */
+    public final of getItem(int i) {
+        ArrayList arrayListE = this.a.c.e();
+        int i2 = this.b;
+        if (i2 >= 0 && i >= i2) {
+            i++;
+        }
+        return (of) arrayListE.get(i);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final void b() {
+        oc ocVar = this.a.c;
+        of ofVar = ocVar.j;
+        if (ofVar != null) {
+            ArrayList arrayListE = ocVar.e();
+            int size = arrayListE.size();
+            for (int i = 0; i < size; i++) {
+                if (((of) arrayListE.get(i)) == ofVar) {
+                    this.b = i;
+                    return;
+                }
+            }
+        }
+        this.b = -1;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.widget.Adapter
+    public final int getCount() {
+        int size = this.a.c.e().size();
+        return this.b < 0 ? size : size - 1;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.widget.Adapter
+    public final long getItemId(int i) {
+        return i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.widget.Adapter
+    public final View getView(int i, View view, ViewGroup viewGroup) {
+        if (view == null) {
+            view = this.a.b.inflate(R.layout.abc_list_menu_item_layout, viewGroup, false);
+        }
+        ((oq) view).f(getItem(i));
+        return view;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.widget.BaseAdapter
+    public final void notifyDataSetChanged() {
+        b();
+        super.notifyDataSetChanged();
+    }
+}

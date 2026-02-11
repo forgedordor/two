@@ -1,0 +1,49 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+public final class zay implements fdpm {
+    final /* synthetic */ fdpm a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public zay(fdpm fdpmVar) {
+        this.a = fdpmVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX WARN: Removed duplicated region for block: B:7:0x0013  */
+    @Override // defpackage.fdpm
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final Object fO(Object obj, fcxy fcxyVar) throws Throwable {
+        zax zaxVar;
+        if (fcxyVar instanceof zax) {
+            zaxVar = (zax) fcxyVar;
+            int i = zaxVar.b;
+            if ((i & Integer.MIN_VALUE) != 0) {
+                zaxVar.b = i - Integer.MIN_VALUE;
+            } else {
+                zaxVar = new zax(this, fcxyVar);
+            }
+        }
+        Object obj2 = zaxVar.a;
+        fcyl fcylVar = fcyl.a;
+        int i2 = zaxVar.b;
+        if (i2 == 0) {
+            fctl.b(obj2);
+            fdpm fdpmVar = this.a;
+            Boolean boolValueOf = Boolean.valueOf(((zbg) obj).d);
+            zaxVar.b = 1;
+            if (fdpmVar.fO(boolValueOf, zaxVar) == fcylVar) {
+                return fcylVar;
+            }
+        } else {
+            if (i2 != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            fctl.b(obj2);
+        }
+        return fctx.a;
+    }
+}

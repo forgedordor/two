@@ -1,0 +1,28 @@
+package defpackage;
+
+import android.graphics.Paint;
+import android.widget.TextView;
+import j$.util.Objects;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class rz {
+    public static final cub a = new cub(30);
+    public static Paint b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static float a(float f) {
+        if (f < 1.0f) {
+            return 1.0f;
+        }
+        return Math.min(f, 1000.0f);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static void b(TextView textView, String str) {
+        if (Objects.equals(textView.getFontVariationSettings(), str)) {
+            textView.setFontVariationSettings("");
+        }
+        textView.setFontVariationSettings(str);
+    }
+}

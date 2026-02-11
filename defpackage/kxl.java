@@ -1,0 +1,21 @@
+package defpackage;
+
+import android.content.Intent;
+import android.os.Build;
+import android.os.Parcelable;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class kxl {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static Object a(Intent intent, String str, Class cls) {
+        if (Build.VERSION.SDK_INT >= 34) {
+            return intent.getParcelableExtra(str, cls);
+        }
+        Parcelable parcelableExtra = intent.getParcelableExtra(str);
+        if (cls.isInstance(parcelableExtra)) {
+            return parcelableExtra;
+        }
+        return null;
+    }
+}

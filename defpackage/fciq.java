@@ -1,0 +1,26 @@
+package defpackage;
+
+import java.util.concurrent.atomic.AtomicBoolean;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+final class fciq extends fbqg {
+    public final fbqf a;
+    final /* synthetic */ fcir b;
+    private final AtomicBoolean c = new AtomicBoolean(false);
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public fciq(fcir fcirVar, fbqf fbqfVar) {
+        this.b = fcirVar;
+        this.a = fbqfVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fbqg
+    public final fbqc a(fbqd fbqdVar) {
+        if (this.c.compareAndSet(false, true)) {
+            this.b.f.c().execute(new fcip(this));
+        }
+        return fbqc.a;
+    }
+}

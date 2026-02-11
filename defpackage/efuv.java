@@ -1,0 +1,59 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class efuv extends vq {
+    final /* synthetic */ efuw a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public efuv(efuw efuwVar) {
+        this.a = efuwVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.vq
+    public final void a() {
+        this.a.p();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.vq
+    public final void b(int i, int i2) {
+        efuw efuwVar = this.a;
+        if (efuwVar.a != null) {
+            i++;
+        }
+        efuwVar.u(i, i2);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.vq
+    public final void d(int i, int i2) {
+        efuw efuwVar = this.a;
+        if (efuwVar.a != null) {
+            i++;
+        }
+        efuwVar.w(i, i2);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.vq
+    public final void e(int i, int i2) {
+        efuw efuwVar = this.a;
+        if (efuwVar.a != null) {
+            i++;
+        }
+        efuwVar.x(i, i2);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.vq
+    public final void g(int i, int i2) {
+        efuw efuwVar = this.a;
+        if (efuwVar.a != null) {
+            i++;
+            i2++;
+        }
+        efuwVar.t(i, i2);
+    }
+}

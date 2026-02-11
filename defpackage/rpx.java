@@ -1,0 +1,12 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class rpx extends RuntimeException {
+    private static final long serialVersionUID = -2556382523004027815L;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public rpx() {
+        super("MediaMetadataRetriever failed to retrieve a frame without throwing, check the adb logs for .*MetadataRetriever.* prior to this exception for details");
+    }
+}

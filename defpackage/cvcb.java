@@ -1,0 +1,72 @@
+package defpackage;
+
+import android.content.Context;
+import android.util.AttributeSet;
+import androidx.constraintlayout.widget.ConstraintLayout;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public class cvcb extends ConstraintLayout implements eyhy {
+    private ehol i;
+    private boolean j;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public cvcb(Context context) {
+        super(context);
+        if (isInEditMode()) {
+            return;
+        }
+        g();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.eyhx
+    public final Object bb() {
+        return ba().bb();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX DEBUG: Method merged with bridge method: ba()Leyhx; */
+    /* JADX DEBUG: Possible override for method androidx.constraintlayout.widget.ConstraintLayout.f()V */
+    @Override // defpackage.eyhy
+    /* renamed from: f, reason: merged with bridge method [inline-methods] */
+    public final ehol ba() {
+        if (this.i == null) {
+            this.i = new ehol(this);
+        }
+        return this.i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    protected final void g() {
+        if (this.j) {
+            return;
+        }
+        this.j = true;
+        ((cuxc) bb()).ap();
+    }
+
+    public cvcb(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+        if (isInEditMode()) {
+            return;
+        }
+        g();
+    }
+
+    public cvcb(Context context, AttributeSet attributeSet, int i) {
+        super(context, attributeSet, i);
+        if (isInEditMode()) {
+            return;
+        }
+        g();
+    }
+
+    public cvcb(Context context, AttributeSet attributeSet, int i, int i2) {
+        super(context, attributeSet, i, i2);
+        if (isInEditMode()) {
+            return;
+        }
+        g();
+    }
+}

@@ -1,0 +1,220 @@
+package com.google.android.gms.maps.internal;
+
+import android.os.Bundle;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
+import com.google.android.aidl.BaseProxy;
+import com.google.android.aidl.BaseStub;
+import com.google.android.gms.dynamic.IObjectWrapper;
+import com.google.android.gms.maps.internal.IOnStreetViewPanoramaReadyCallback;
+import com.google.android.gms.maps.internal.IStreetViewPanoramaDelegate;
+import defpackage.sgh;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public interface IStreetViewPanoramaViewDelegate extends IInterface {
+
+    /* compiled from: PG */
+    public static abstract class Stub extends BaseStub implements IStreetViewPanoramaViewDelegate {
+        static final int TRANSACTION_getStreetViewPanorama = 1;
+        static final int TRANSACTION_getStreetViewPanoramaAsync = 9;
+        static final int TRANSACTION_getView = 8;
+        static final int TRANSACTION_onCreate = 2;
+        static final int TRANSACTION_onDestroy = 5;
+        static final int TRANSACTION_onLowMemory = 6;
+        static final int TRANSACTION_onPause = 4;
+        static final int TRANSACTION_onResume = 3;
+        static final int TRANSACTION_onSaveInstanceState = 7;
+        static final int TRANSACTION_onStart = 10;
+        static final int TRANSACTION_onStop = 11;
+
+        /* compiled from: PG */
+        public static class Proxy extends BaseProxy implements IStreetViewPanoramaViewDelegate {
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            public Proxy(IBinder iBinder) {
+                super(iBinder, "com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate");
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate
+            public IStreetViewPanoramaDelegate getStreetViewPanorama() {
+                Parcel parcelTransactAndReadException = transactAndReadException(1, obtainAndWriteInterfaceToken());
+                IStreetViewPanoramaDelegate iStreetViewPanoramaDelegateAsInterface = IStreetViewPanoramaDelegate.Stub.asInterface(parcelTransactAndReadException.readStrongBinder());
+                parcelTransactAndReadException.recycle();
+                return iStreetViewPanoramaDelegateAsInterface;
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate
+            public void getStreetViewPanoramaAsync(IOnStreetViewPanoramaReadyCallback iOnStreetViewPanoramaReadyCallback) {
+                Parcel parcelObtainAndWriteInterfaceToken = obtainAndWriteInterfaceToken();
+                sgh.f(parcelObtainAndWriteInterfaceToken, iOnStreetViewPanoramaReadyCallback);
+                transactAndReadExceptionReturnVoid(9, parcelObtainAndWriteInterfaceToken);
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate
+            public IObjectWrapper getView() {
+                Parcel parcelTransactAndReadException = transactAndReadException(8, obtainAndWriteInterfaceToken());
+                IObjectWrapper iObjectWrapperAsInterface = IObjectWrapper.Stub.asInterface(parcelTransactAndReadException.readStrongBinder());
+                parcelTransactAndReadException.recycle();
+                return iObjectWrapperAsInterface;
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate
+            public void onCreate(Bundle bundle) {
+                Parcel parcelObtainAndWriteInterfaceToken = obtainAndWriteInterfaceToken();
+                sgh.d(parcelObtainAndWriteInterfaceToken, bundle);
+                transactAndReadExceptionReturnVoid(2, parcelObtainAndWriteInterfaceToken);
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate
+            public void onDestroy() {
+                transactAndReadExceptionReturnVoid(5, obtainAndWriteInterfaceToken());
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate
+            public void onLowMemory() {
+                transactAndReadExceptionReturnVoid(6, obtainAndWriteInterfaceToken());
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate
+            public void onPause() {
+                transactAndReadExceptionReturnVoid(4, obtainAndWriteInterfaceToken());
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate
+            public void onResume() {
+                transactAndReadExceptionReturnVoid(3, obtainAndWriteInterfaceToken());
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate
+            public void onSaveInstanceState(Bundle bundle) {
+                Parcel parcelObtainAndWriteInterfaceToken = obtainAndWriteInterfaceToken();
+                sgh.d(parcelObtainAndWriteInterfaceToken, bundle);
+                Parcel parcelTransactAndReadException = transactAndReadException(7, parcelObtainAndWriteInterfaceToken);
+                if (parcelTransactAndReadException.readInt() != 0) {
+                    bundle.readFromParcel(parcelTransactAndReadException);
+                }
+                parcelTransactAndReadException.recycle();
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate
+            public void onStart() {
+                transactAndReadExceptionReturnVoid(10, obtainAndWriteInterfaceToken());
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate
+            public void onStop() {
+                transactAndReadExceptionReturnVoid(11, obtainAndWriteInterfaceToken());
+            }
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+        public Stub() {
+            super("com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate");
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+        public static IStreetViewPanoramaViewDelegate asInterface(IBinder iBinder) {
+            if (iBinder == null) {
+                return null;
+            }
+            IInterface iInterfaceQueryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.maps.internal.IStreetViewPanoramaViewDelegate");
+            return iInterfaceQueryLocalInterface instanceof IStreetViewPanoramaViewDelegate ? (IStreetViewPanoramaViewDelegate) iInterfaceQueryLocalInterface : new Proxy(iBinder);
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+        @Override // com.google.android.aidl.BaseStub
+        protected boolean dispatchTransaction(int i, Parcel parcel, Parcel parcel2, int i2) {
+            switch (i) {
+                case 1:
+                    IStreetViewPanoramaDelegate streetViewPanorama = getStreetViewPanorama();
+                    parcel2.writeNoException();
+                    sgh.f(parcel2, streetViewPanorama);
+                    return true;
+                case 2:
+                    Bundle bundle = (Bundle) sgh.a(parcel, Bundle.CREATOR);
+                    enforceNoDataAvail(parcel);
+                    onCreate(bundle);
+                    parcel2.writeNoException();
+                    return true;
+                case 3:
+                    onResume();
+                    parcel2.writeNoException();
+                    return true;
+                case 4:
+                    onPause();
+                    parcel2.writeNoException();
+                    return true;
+                case 5:
+                    onDestroy();
+                    parcel2.writeNoException();
+                    return true;
+                case 6:
+                    onLowMemory();
+                    parcel2.writeNoException();
+                    return true;
+                case 7:
+                    Bundle bundle2 = (Bundle) sgh.a(parcel, Bundle.CREATOR);
+                    enforceNoDataAvail(parcel);
+                    onSaveInstanceState(bundle2);
+                    parcel2.writeNoException();
+                    sgh.e(parcel2, bundle2);
+                    return true;
+                case 8:
+                    IObjectWrapper view = getView();
+                    parcel2.writeNoException();
+                    sgh.f(parcel2, view);
+                    return true;
+                case 9:
+                    IOnStreetViewPanoramaReadyCallback iOnStreetViewPanoramaReadyCallbackAsInterface = IOnStreetViewPanoramaReadyCallback.Stub.asInterface(parcel.readStrongBinder());
+                    enforceNoDataAvail(parcel);
+                    getStreetViewPanoramaAsync(iOnStreetViewPanoramaReadyCallbackAsInterface);
+                    parcel2.writeNoException();
+                    return true;
+                case 10:
+                    onStart();
+                    parcel2.writeNoException();
+                    return true;
+                case 11:
+                    onStop();
+                    parcel2.writeNoException();
+                    return true;
+                default:
+                    return false;
+            }
+        }
+    }
+
+    IStreetViewPanoramaDelegate getStreetViewPanorama();
+
+    void getStreetViewPanoramaAsync(IOnStreetViewPanoramaReadyCallback iOnStreetViewPanoramaReadyCallback);
+
+    IObjectWrapper getView();
+
+    void onCreate(Bundle bundle);
+
+    void onDestroy();
+
+    void onLowMemory();
+
+    void onPause();
+
+    void onResume();
+
+    void onSaveInstanceState(Bundle bundle);
+
+    void onStart();
+
+    void onStop();
+}

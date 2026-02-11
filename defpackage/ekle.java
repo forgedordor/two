@@ -1,0 +1,63 @@
+package defpackage;
+
+import java.lang.ref.ReferenceQueue;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class ekle implements ekkk {
+    public static final ekle a = new ekle();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static final eklg g(eklh eklhVar, Object obj, int i, eklg eklgVar) {
+        ReferenceQueue referenceQueue = eklhVar.g;
+        return eklgVar == null ? new eklg(referenceQueue, obj, i) : new eklf(referenceQueue, obj, i, eklgVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ekkk
+    public final /* bridge */ /* synthetic */ ekkj a(ekkn ekknVar, ekkj ekkjVar, ekkj ekkjVar2) {
+        eklh eklhVar = (eklh) ekknVar;
+        eklg eklgVar = (eklg) ekkjVar;
+        eklg eklgVar2 = (eklg) ekkjVar2;
+        Object obj = eklgVar.get();
+        if (obj == null || ekkn.m(eklgVar)) {
+            return null;
+        }
+        eklg eklgVarG = g(eklhVar, obj, eklgVar.a, eklgVar2);
+        eklgVarG.b = eklgVar.b.b(eklhVar.h, eklgVarG);
+        return eklgVarG;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ekkk
+    public final /* bridge */ /* synthetic */ ekkj b(ekkn ekknVar, Object obj, int i, ekkj ekkjVar) {
+        return g((eklh) ekknVar, obj, i, (eklg) ekkjVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ekkk
+    public final /* synthetic */ ekkn c(eklm eklmVar, int i) {
+        return new eklh(eklmVar, i);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ekkk
+    public final ekkp d() {
+        return ekkp.WEAK;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ekkk
+    public final ekkp e() {
+        return ekkp.WEAK;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ekkk
+    public final /* bridge */ /* synthetic */ void f(ekkn ekknVar, ekkj ekkjVar, Object obj) {
+        eklg eklgVar = (eklg) ekkjVar;
+        eklj ekljVar = eklgVar.b;
+        eklgVar.b = new eklk(((eklh) ekknVar).h, obj, eklgVar);
+        ekljVar.clear();
+    }
+}

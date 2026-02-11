@@ -1,0 +1,27 @@
+package com.google.android.gms.auth.api.signin.internal;
+
+import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
+import com.google.android.gms.auth.api.signin.internal.ISignInCallbacks;
+import com.google.android.gms.common.api.Status;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public class AbstractSignInCallbacks extends ISignInCallbacks.Stub {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.android.gms.auth.api.signin.internal.ISignInCallbacks
+    public void onAccessRevokedFromGoogle(Status status) {
+        throw new UnsupportedOperationException();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.android.gms.auth.api.signin.internal.ISignInCallbacks
+    public void onSignedOutFromGoogle(Status status) {
+        throw new UnsupportedOperationException();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.android.gms.auth.api.signin.internal.ISignInCallbacks
+    public void onSilentSignedInToGoogle(GoogleSignInAccount googleSignInAccount, Status status) {
+        throw new UnsupportedOperationException();
+    }
+}

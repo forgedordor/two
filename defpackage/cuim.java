@@ -1,0 +1,18 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+final /* synthetic */ class cuim extends fdbo implements fdae {
+    public static final cuim a = new cuim();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public cuim() {
+        super(0, asgl.class, "get", "get()Z", 0);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fdae
+    public final /* bridge */ /* synthetic */ Object invoke() {
+        return Boolean.valueOf(asgl.a());
+    }
+}

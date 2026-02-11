@@ -1,0 +1,48 @@
+package defpackage;
+
+import android.os.Bundle;
+import com.google.android.gms.common.ConnectionResult;
+import com.google.android.gms.common.api.Status;
+import java.util.ArrayDeque;
+import java.util.Queue;
+import java.util.function.Consumer;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+final class dcrx implements dcgy, dcii {
+    public final Queue a = new ArrayDeque();
+    public Status b = new Status(17, "None of the GmsClient connection callbacks have been called.");
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private final void a() {
+        while (true) {
+            Consumer consumerM177m = aky$$ExternalSyntheticApiModelOutline0.m177m(this.a.poll());
+            if (consumerM177m == null) {
+                return;
+            } else {
+                consumerM177m.accept(this.b);
+            }
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dcgy
+    public final void onConnected(Bundle bundle) {
+        this.b = Status.a;
+        a();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dcii
+    public final void onConnectionFailed(ConnectionResult connectionResult) {
+        this.b = new Status(connectionResult, "Connection to the GMS Core module failed.");
+        a();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dcgy
+    public final void onConnectionSuspended(int i) {
+        this.b = new Status(20, a.g(i, "Connection to the GMS Core module was suspended, cause: "));
+        a();
+    }
+}

@@ -1,0 +1,333 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class cuh extends ctj {
+    private int f;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public cuh() {
+        this((byte[]) null);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private final int g(int i) {
+        int i2 = this.d;
+        int i3 = i & i2;
+        int i4 = 0;
+        while (true) {
+            long[] jArr = this.a;
+            int i5 = i3 >> 3;
+            int i6 = (i3 & 7) << 3;
+            long j = ((jArr[i5 + 1] << (64 - i6)) & ((-i6) >> 63)) | (jArr[i5] >>> i6);
+            long j2 = j & ((~j) << 7) & (-9187201950435737472L);
+            if (j2 != 0) {
+                return (i3 + (Long.numberOfTrailingZeros(j2) >> 3)) & i2;
+            }
+            i4 += 8;
+            i3 = (i3 + i4) & i2;
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private final void h() {
+        this.f = cvp.a(this.d) - this.e;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private final void i(int i) {
+        long[] jArr;
+        int iMax = i > 0 ? Math.max(7, cvp.c(i)) : 0;
+        this.d = iMax;
+        if (iMax == 0) {
+            jArr = cvp.a;
+        } else {
+            jArr = new long[(iMax + 15) >> 3];
+            fcur.t(jArr, -9187201950435737472L, jArr.length);
+        }
+        this.a = jArr;
+        long[] jArr2 = this.a;
+        int i2 = iMax >> 3;
+        long j = 255 << ((iMax & 7) << 3);
+        jArr2[i2] = (jArr2[i2] & (~j)) | j;
+        h();
+        this.b = new int[iMax];
+        this.c = new Object[iMax];
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int c(int i) {
+        long j;
+        long j2;
+        long j3;
+        long[] jArr;
+        long[] jArr2;
+        int i2 = -862048943;
+        int i3 = i * (-862048943);
+        int i4 = i3 ^ (i3 << 16);
+        int i5 = i4 >>> 7;
+        int i6 = this.d;
+        int i7 = i5 & i6;
+        int i8 = 0;
+        while (true) {
+            long[] jArr3 = this.a;
+            int i9 = i7 >> 3;
+            int i10 = (i7 & 7) << 3;
+            long j4 = jArr3[i9] >>> i10;
+            long j5 = jArr3[i9 + 1] << (64 - i10);
+            int i11 = i2;
+            int i12 = i4;
+            long j6 = i4 & 127;
+            long j7 = (j5 & ((-i10) >> 63)) | j4;
+            long j8 = (72340172838076673L * j6) ^ j7;
+            for (long j9 = (j8 - 72340172838076673L) & (~j8) & (-9187201950435737472L); j9 != 0; j9 &= j9 - 1) {
+                int iNumberOfTrailingZeros = ((Long.numberOfTrailingZeros(j9) >> 3) + i7) & i6;
+                if (this.b[iNumberOfTrailingZeros] == i) {
+                    return iNumberOfTrailingZeros;
+                }
+            }
+            long j10 = j7 & ((~j7) << 6) & (-9187201950435737472L);
+            char c = '\b';
+            if (j10 != 0) {
+                int iG = g(i5);
+                long j11 = 255;
+                if (this.f != 0 || ((this.a[iG >> 3] >> ((iG & 7) << 3)) & 255) == 254) {
+                    j = j6;
+                    j2 = 255;
+                    j3 = 128;
+                } else {
+                    int i13 = this.d;
+                    if (i13 > 8) {
+                        j3 = 128;
+                        if (Long.compare((this.e * 32) ^ Long.MIN_VALUE, (i13 * 25) ^ Long.MIN_VALUE) <= 0) {
+                            long[] jArr4 = this.a;
+                            int i14 = this.d;
+                            int[] iArr = this.b;
+                            Object[] objArr = this.c;
+                            int i15 = i14 + 7;
+                            int i16 = 0;
+                            while (i16 < (i15 >> 3)) {
+                                char c2 = c;
+                                long j12 = jArr4[i16] & (-9187201950435737472L);
+                                jArr4[i16] = (-72340172838076674L) & ((~j12) + (j12 >>> 7));
+                                i16++;
+                                i15 = i15;
+                                i11 = i11;
+                                c = c2;
+                                j11 = j11;
+                            }
+                            j2 = j11;
+                            int i17 = i11;
+                            int iB = fcur.B(jArr4);
+                            int i18 = iB - 1;
+                            jArr4[i18] = (jArr4[i18] & 72057594037927935L) | (-72057594037927936L);
+                            jArr4[iB] = jArr4[0];
+                            int i19 = 0;
+                            while (i19 != i14) {
+                                int i20 = i19 >> 3;
+                                int i21 = (i19 & 7) << 3;
+                                long j13 = (jArr4[i20] >> i21) & j2;
+                                if (j13 != 128 && j13 == 254) {
+                                    int i22 = iArr[i19] * i17;
+                                    int i23 = i22 ^ (i22 << 16);
+                                    int i24 = i23 & 127;
+                                    int i25 = i23 >>> 7;
+                                    int iG2 = g(i25);
+                                    int i26 = i25 & i14;
+                                    int i27 = i17;
+                                    long j14 = j6;
+                                    long[] jArr5 = jArr4;
+                                    long j15 = i24;
+                                    if (((iG2 - i26) & i14) / 8 == ((i19 - i26) & i14) / 8) {
+                                        jArr5[i20] = (j15 << i21) | ((~(j2 << i21)) & jArr5[i20]);
+                                        jArr5[fcur.B(jArr5)] = (jArr5[0] & 72057594037927935L) | Long.MIN_VALUE;
+                                        i19++;
+                                    } else {
+                                        int i28 = iG2 >> 3;
+                                        long j16 = jArr5[i28];
+                                        int i29 = (iG2 & 7) << 3;
+                                        long j17 = j15 << i29;
+                                        long j18 = (~(j2 << i29)) & j16;
+                                        if (((j16 >> i29) & j2) == 128) {
+                                            long j19 = ~(j2 << i21);
+                                            jArr5[i28] = j18 | j17;
+                                            jArr5[i20] = (jArr5[i20] & j19) | (128 << i21);
+                                            iArr[iG2] = iArr[i19];
+                                            iArr[i19] = 0;
+                                            objArr[iG2] = objArr[i19];
+                                            objArr[i19] = null;
+                                        } else {
+                                            jArr5[i28] = j18 | j17;
+                                            int i30 = iArr[iG2];
+                                            iArr[iG2] = iArr[i19];
+                                            iArr[i19] = i30;
+                                            Object obj = objArr[iG2];
+                                            objArr[iG2] = objArr[i19];
+                                            objArr[i19] = obj;
+                                            i19--;
+                                        }
+                                        jArr5[fcur.B(jArr5)] = (jArr5[0] & 72057594037927935L) | Long.MIN_VALUE;
+                                        i19++;
+                                    }
+                                    jArr4 = jArr5;
+                                    i17 = i27;
+                                    j6 = j14;
+                                } else {
+                                    i19++;
+                                }
+                            }
+                            j = j6;
+                            h();
+                        }
+                        iG = g(i5);
+                    } else {
+                        j3 = 128;
+                    }
+                    j = j6;
+                    j2 = 255;
+                    int iB2 = cvp.b(this.d);
+                    long[] jArr6 = this.a;
+                    int[] iArr2 = this.b;
+                    Object[] objArr2 = this.c;
+                    int i31 = this.d;
+                    i(iB2);
+                    long[] jArr7 = this.a;
+                    int[] iArr3 = this.b;
+                    Object[] objArr3 = this.c;
+                    int i32 = this.d;
+                    int i33 = 0;
+                    while (i33 < i31) {
+                        if (((jArr6[i33 >> 3] >> ((i33 & 7) << 3)) & 255) < j3) {
+                            int i34 = iArr2[i33];
+                            int i35 = i34 * i11;
+                            int iG3 = g((i35 ^ (i35 << 16)) >>> 7);
+                            int i36 = iG3 >> 3;
+                            int i37 = (iG3 & 7) << 3;
+                            jArr = jArr7;
+                            jArr2 = jArr6;
+                            long j20 = (jArr7[i36] & (~(255 << i37))) | ((r12 & 127) << i37);
+                            jArr[i36] = j20;
+                            jArr[(((iG3 - 7) & i32) + (i32 & 7)) >> 3] = j20;
+                            iArr3[iG3] = i34;
+                            objArr3[iG3] = objArr2[i33];
+                        } else {
+                            jArr = jArr7;
+                            jArr2 = jArr6;
+                        }
+                        i33++;
+                        jArr6 = jArr2;
+                        jArr7 = jArr;
+                    }
+                    iG = g(i5);
+                }
+                this.e++;
+                int i38 = this.f;
+                long[] jArr8 = this.a;
+                int i39 = iG >> 3;
+                long j21 = jArr8[i39];
+                int i40 = (iG & 7) << 3;
+                this.f = i38 - (((j21 >> i40) & j2) != j3 ? 0 : 1);
+                int i41 = this.d;
+                long j22 = (j21 & (~(j2 << i40))) | (j << i40);
+                jArr8[i39] = j22;
+                jArr8[(((iG - 7) & i41) + (i41 & 7)) >> 3] = j22;
+                return iG;
+            }
+            i8 += 8;
+            i7 = (i7 + i8) & i6;
+            i4 = i12;
+            i2 = i11;
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX WARN: Code restructure failed: missing block: B:11:0x0062, code lost:
+    
+        if (((r4 & ((~r4) << 6)) & (-9187201950435737472L)) == 0) goto L18;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:12:0x0064, code lost:
+    
+        r10 = -1;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final Object d(int i) {
+        int iNumberOfTrailingZeros;
+        int i2 = (-862048943) * i;
+        int i3 = this.d;
+        int i4 = ((i2 ^ (i2 << 16)) >>> 7) & i3;
+        int i5 = 0;
+        loop0: while (true) {
+            long[] jArr = this.a;
+            int i6 = i4 >> 3;
+            int i7 = (i4 & 7) << 3;
+            long j = (((-i7) >> 63) & (jArr[i6 + 1] << (64 - i7))) | (jArr[i6] >>> i7);
+            long j2 = j ^ ((r0 & 127) * 72340172838076673L);
+            long j3 = (~j2) & ((-72340172838076673L) + j2) & (-9187201950435737472L);
+            while (true) {
+                if (j3 == 0) {
+                    break;
+                }
+                iNumberOfTrailingZeros = ((Long.numberOfTrailingZeros(j3) >> 3) + i4) & i3;
+                if (this.b[iNumberOfTrailingZeros] == i) {
+                    break loop0;
+                }
+                j3 &= (-1) + j3;
+            }
+            i5 += 8;
+            i4 = (i4 + i5) & i3;
+        }
+        if (iNumberOfTrailingZeros < 0) {
+            return null;
+        }
+        this.e--;
+        long[] jArr2 = this.a;
+        int i8 = this.d;
+        int i9 = iNumberOfTrailingZeros >> 3;
+        int i10 = (iNumberOfTrailingZeros & 7) << 3;
+        long j4 = (jArr2[i9] & (~(255 << i10))) | (254 << i10);
+        jArr2[i9] = j4;
+        jArr2[(((iNumberOfTrailingZeros - 7) & i8) + (i8 & 7)) >> 3] = j4;
+        Object[] objArr = this.c;
+        Object obj = objArr[iNumberOfTrailingZeros];
+        objArr[iNumberOfTrailingZeros] = null;
+        return obj;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void e() {
+        this.e = 0;
+        if (this.a != cvp.a) {
+            long[] jArr = this.a;
+            fcur.t(jArr, -9187201950435737472L, jArr.length);
+            long[] jArr2 = this.a;
+            int i = this.d;
+            int i2 = i >> 3;
+            long j = 255 << ((i & 7) << 3);
+            jArr2[i2] = (jArr2[i2] & (~j)) | j;
+        }
+        fcur.d(this.c, null, 0, this.d);
+        h();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void f(int i, Object obj) {
+        int iC = c(i);
+        this.b[iC] = i;
+        this.c[iC] = obj;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    public cuh(int i) {
+        if (i < 0) {
+            cwh.a("Capacity must be a positive value.");
+        }
+        i(cvp.d(i));
+    }
+
+    /* JADX DEBUG: Can't inline method, not implemented redirect type for insn: 0x0001: CONSTRUCTOR (6 int) A[MD:(int):void (m)] (LINE:5) call: cuh.<init>(int):void type: THIS */
+    public /* synthetic */ cuh(byte[] bArr) {
+        this(6);
+    }
+}

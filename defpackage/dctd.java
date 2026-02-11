@@ -1,0 +1,37 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+final class dctd {
+    private final boolean a;
+    private final boolean b;
+    private final boolean c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dctd(boolean z, boolean z2, boolean z3) {
+        this.a = z;
+        this.b = z2;
+        this.c = z3;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final int a() {
+        if (!this.a) {
+            return 1;
+        }
+        if (this.c) {
+            return 4;
+        }
+        return this.b ? 3 : 2;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final boolean b() {
+        return c() || a() == 3;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final boolean c() {
+        return a() == 4;
+    }
+}

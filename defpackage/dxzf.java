@@ -1,0 +1,42 @@
+package defpackage;
+
+import java.util.Iterator;
+import java.util.concurrent.CopyOnWriteArrayList;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dxzf {
+    public dxzc a;
+    private final CopyOnWriteArrayList b = new CopyOnWriteArrayList();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dxzf() {
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void a(dxze dxzeVar) {
+        this.b.add(dxzeVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void b(dxze dxzeVar) {
+        this.b.remove(dxzeVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void c(dxzc dxzcVar) {
+        if (ecei.a(dxzcVar, this.a)) {
+            return;
+        }
+        this.a = dxzcVar;
+        Iterator it = this.b.iterator();
+        while (it.hasNext()) {
+            ((dxze) it.next()).a();
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    public dxzf(dxzc dxzcVar) {
+        this.a = dxzcVar;
+    }
+}

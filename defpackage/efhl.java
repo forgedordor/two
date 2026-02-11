@@ -1,0 +1,80 @@
+package defpackage;
+
+import com.google.android.rcs.client.messaging.data.RcsDestinationId;
+import j$.util.Optional;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class efhl extends efiw {
+    private final String a;
+    private final RcsDestinationId b;
+    private final Optional c;
+    private final efiv d;
+    private final Optional e;
+    private final Optional f;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public efhl(String str, RcsDestinationId rcsDestinationId, Optional optional, efiv efivVar, Optional optional2, Optional optional3) {
+        this.a = str;
+        this.b = rcsDestinationId;
+        this.c = optional;
+        this.d = efivVar;
+        this.e = optional2;
+        this.f = optional3;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.efiw
+    public final efiv a() {
+        return this.d;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.efiw
+    public final RcsDestinationId b() {
+        return this.b;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.efiw
+    public final Optional c() {
+        return this.f;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.efiw
+    public final Optional d() {
+        return this.c;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.efiw
+    public final Optional e() {
+        return this.e;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (obj instanceof efiw) {
+            efiw efiwVar = (efiw) obj;
+            if (this.a.equals(efiwVar.f()) && this.b.equals(efiwVar.b()) && this.c.equals(efiwVar.d()) && this.d.equals(efiwVar.a()) && this.e.equals(efiwVar.e()) && this.f.equals(efiwVar.c())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.efiw
+    public final String f() {
+        return this.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int hashCode() {
+        return ((((((((((this.a.hashCode() ^ 1000003) * 1000003) ^ this.b.hashCode()) * 1000003) ^ this.c.hashCode()) * 1000003) ^ this.d.hashCode()) * 1000003) ^ this.e.hashCode()) * 1000003) ^ this.f.hashCode();
+    }
+}

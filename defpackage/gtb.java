@@ -1,0 +1,32 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class gtb implements fdpm {
+    final /* synthetic */ iac a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public gtb(iac iacVar) {
+        this.a = iacVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fdpm
+    public final /* bridge */ /* synthetic */ Object fO(Object obj, fcxy fcxyVar) {
+        ebj ebjVar = (ebj) obj;
+        if (ebjVar instanceof ebm) {
+            this.a.add(ebjVar);
+        } else if (ebjVar instanceof ebn) {
+            this.a.remove(((ebn) ebjVar).a);
+        } else if (ebjVar instanceof ebl) {
+            this.a.remove(((ebl) ebjVar).a);
+        } else if (ebjVar instanceof eba) {
+            this.a.add(ebjVar);
+        } else if (ebjVar instanceof ebb) {
+            this.a.remove(((ebb) ebjVar).a);
+        } else if (ebjVar instanceof eaz) {
+            this.a.remove(((eaz) ebjVar).a);
+        }
+        return fctx.a;
+    }
+}

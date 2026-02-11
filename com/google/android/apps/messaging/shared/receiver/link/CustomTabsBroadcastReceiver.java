@@ -1,0 +1,22 @@
+package com.google.android.apps.messaging.shared.receiver.link;
+
+import android.content.BroadcastReceiver;
+import android.content.ClipData;
+import android.content.ClipboardManager;
+import android.content.Context;
+import android.content.Intent;
+import defpackage.ejwk;
+
+/* compiled from: PG */
+/* loaded from: classes8.dex */
+public final class CustomTabsBroadcastReceiver extends BroadcastReceiver {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.content.BroadcastReceiver
+    public final void onReceive(Context context, Intent intent) {
+        String dataString = intent.getDataString();
+        if (ejwk.c(dataString)) {
+            return;
+        }
+        ((ClipboardManager) context.getSystemService("clipboard")).setPrimaryClip(ClipData.newPlainText(null, dataString));
+    }
+}

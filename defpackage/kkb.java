@@ -1,0 +1,30 @@
+package defpackage;
+
+import android.os.Handler;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class kkb extends fdbr implements fdap {
+    public static final kkb a = new kkb();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public kkb() {
+        super(1);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fdap
+    public final /* bridge */ /* synthetic */ Object invoke(Object obj) {
+        kkt kktVar = (kkt) obj;
+        Handler handler = kktVar.getHandler();
+        final fdae fdaeVar = kktVar.r;
+        handler.post(new Runnable() { // from class: kka
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // java.lang.Runnable
+            public final void run() {
+                fdaeVar.invoke();
+            }
+        });
+        return fctx.a;
+    }
+}

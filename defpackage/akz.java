@@ -1,0 +1,26 @@
+package defpackage;
+
+import android.content.Context;
+import android.content.Intent;
+import android.net.Uri;
+import android.os.Bundle;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class akz {
+    public final Intent a;
+    public final Bundle b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public akz(Intent intent, Bundle bundle) {
+        this.a = intent;
+        this.b = bundle;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void a(Context context, Uri uri) {
+        Intent intent = this.a;
+        intent.setData(uri);
+        context.startActivity(intent, this.b);
+    }
+}

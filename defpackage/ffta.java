@@ -1,0 +1,17 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class ffta extends ffti {
+    public int a;
+    public int b;
+    public int c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    protected ffta() {
+        super(1);
+        this.a = 0;
+        this.b = 0;
+        this.c = 0;
+    }
+}

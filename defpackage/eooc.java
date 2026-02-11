@@ -1,0 +1,17 @@
+package defpackage;
+
+import j$.time.Duration;
+import j$.time.Instant;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class eooc {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static final Duration a(Instant instant, Instant instant2) {
+        instant.getClass();
+        instant2.getClass();
+        Duration durationBetween = Duration.between(instant2, instant);
+        durationBetween.getClass();
+        return durationBetween;
+    }
+}

@@ -1,0 +1,27 @@
+package defpackage;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
+import com.google.android.gms.common.internal.safeparcel.SafeParcelable;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+public final class sjq extends AbstractSafeParcelable implements SafeParcelable {
+    public static final Parcelable.Creator<sjq> CREATOR = new sjr();
+    public final String a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public sjq(String str) {
+        this.a = str;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        String str = this.a;
+        int iA = dclw.a(parcel);
+        dclw.m(parcel, 1, str, false);
+        dclw.c(parcel, iA);
+    }
+}

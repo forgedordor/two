@@ -1,0 +1,14 @@
+package com.google.android.apps.messaging.ui.mediapicker.c2o.customization;
+
+import android.content.Context;
+import android.support.v7.widget.RecyclerView;
+import android.util.AttributeSet;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public final class CustomizationRecyclerView extends RecyclerView {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public CustomizationRecyclerView(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+    }
+}

@@ -1,0 +1,17 @@
+package defpackage;
+
+import android.content.Context;
+import com.google.android.ims.network.common.RcsEngine;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dhbd {
+    public final Context a;
+    public final RcsEngine b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dhbd(Context context, RcsEngine rcsEngine) {
+        this.a = context;
+        this.b = rcsEngine;
+    }
+}

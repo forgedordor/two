@@ -1,0 +1,24 @@
+package defpackage;
+
+import android.graphics.drawable.Animatable2;
+import android.graphics.drawable.Drawable;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public class pnz {
+    Animatable2.AnimationCallback a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final Animatable2.AnimationCallback a() {
+        if (this.a == null) {
+            this.a = new pny(this);
+        }
+        return this.a;
+    }
+
+    public void b(Drawable drawable) {
+    }
+
+    public void c(Drawable drawable) {
+    }
+}

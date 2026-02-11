@@ -1,0 +1,50 @@
+package org.chromium.net;
+
+import android.net.TrafficStats;
+import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public class ThreadStatsUid {
+    private static final Method sClearThreadStatsUid;
+    private static final Method sSetThreadStatsUid;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        try {
+            try {
+                sSetThreadStatsUid = TrafficStats.class.getMethod("setThreadStatsUid", Integer.TYPE);
+                sClearThreadStatsUid = TrafficStats.class.getMethod("clearThreadStatsUid", null);
+            } catch (NoSuchMethodException | SecurityException e) {
+                e = e;
+                throw new RuntimeException("Unable to get TrafficStats methods", e);
+            }
+        } catch (SecurityException e2) {
+            e = e2;
+            throw new RuntimeException("Unable to get TrafficStats methods", e);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void clear() throws IllegalAccessException, IllegalArgumentException, InvocationTargetException {
+        try {
+            sClearThreadStatsUid.invoke(null, null);
+        } catch (IllegalAccessException e) {
+            throw new RuntimeException("TrafficStats.clearThreadStatsUid failed", e);
+        } catch (InvocationTargetException e2) {
+            throw new RuntimeException("TrafficStats.clearThreadStatsUid failed", e2);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void set(int i) throws IllegalAccessException, IllegalArgumentException, InvocationTargetException {
+        try {
+            sSetThreadStatsUid.invoke(null, Integer.valueOf(i));
+        } catch (IllegalAccessException e) {
+            throw new RuntimeException("TrafficStats.setThreadStatsUid failed", e);
+        } catch (InvocationTargetException e2) {
+            throw new RuntimeException("TrafficStats.setThreadStatsUid failed", e2);
+        }
+    }
+}

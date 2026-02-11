@@ -1,0 +1,31 @@
+package defpackage;
+
+import android.os.Bundle;
+import j$.util.DesugarCollections;
+import java.util.List;
+import java.util.Locale;
+import java.util.concurrent.Executor;
+import java.util.concurrent.Executors;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class eult {
+    static final Executor a = Executors.newFixedThreadPool(1);
+    static final euji b = new euji();
+    public static final /* synthetic */ int f = 0;
+    public final CharSequence c;
+    public final List d;
+    public final Bundle e;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public eult(CharSequence charSequence, List list, Bundle bundle) {
+        this.c = charSequence;
+        this.d = DesugarCollections.unmodifiableList(list);
+        this.e = bundle;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return String.format(Locale.US, "TextLinks{fullText=%s, links=%s}", this.c, this.d);
+    }
+}

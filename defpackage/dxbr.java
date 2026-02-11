@@ -1,0 +1,23 @@
+package defpackage;
+
+import android.webkit.WebView;
+import com.google.android.libraries.messaging.lighter.ui.lighterwebview.LighterWebView;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dxbr extends dxbs {
+    final /* synthetic */ LighterWebView a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public dxbr(LighterWebView lighterWebView, ejwi ejwiVar) {
+        super(ejwiVar);
+        this.a = lighterWebView;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.webkit.WebViewClient
+    public final boolean shouldOverrideUrlLoading(WebView webView, String str) {
+        return this.a.b(webView, str).booleanValue();
+    }
+}

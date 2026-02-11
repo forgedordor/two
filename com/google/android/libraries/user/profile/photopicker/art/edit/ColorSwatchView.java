@@ -1,0 +1,49 @@
+package com.google.android.libraries.user.profile.photopicker.art.edit;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.os.Looper;
+import android.util.AttributeSet;
+import android.view.View;
+import defpackage.kzb;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public class ColorSwatchView extends View {
+    private final Paint a;
+    private int b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ColorSwatchView(Context context) {
+        this(context, null);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void a(float f, float f2, float f3) {
+        this.b = kzb.c(new float[]{f, f2, f3});
+        this.a.setColorFilter(null);
+        if (Looper.getMainLooper().getThread() == Thread.currentThread()) {
+            invalidate();
+        } else {
+            postInvalidate();
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.view.View
+    protected final void onDraw(Canvas canvas) {
+        float width = getWidth();
+        float height = getHeight();
+        Paint paint = this.a;
+        paint.setColor(this.b);
+        canvas.drawCircle(width / 2.0f, height / 2.0f, (getWidth() - getPaddingLeft()) / 2.0f, paint);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    public ColorSwatchView(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+        this.a = new Paint(1);
+        this.b = kzb.c(new float[]{0.0f, 1.0f, 0.5f});
+    }
+}

@@ -1,0 +1,35 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class ejic extends evsf implements evui {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ejic() {
+        super(ejih.a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void a(ejid ejidVar) {
+        copyOnWrite();
+        ejih ejihVar = (ejih) this.instance;
+        ejie ejieVar = (ejie) ejidVar.build();
+        ejih ejihVar2 = ejih.a;
+        ejieVar.getClass();
+        evtg evtgVar = ejihVar.d;
+        if (!evtgVar.c()) {
+            ejihVar.d = evsn.mutableCopy(evtgVar);
+        }
+        ejihVar.d.add(ejieVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void b(ejif ejifVar) {
+        copyOnWrite();
+        ejih ejihVar = (ejih) this.instance;
+        ejig ejigVar = (ejig) ejifVar.build();
+        ejih ejihVar2 = ejih.a;
+        ejigVar.getClass();
+        ejihVar.a();
+        ejihVar.e.add(ejigVar);
+    }
+}

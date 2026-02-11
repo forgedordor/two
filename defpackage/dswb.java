@@ -1,0 +1,56 @@
+package defpackage;
+
+import android.view.View;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dswb {
+    public final dsxb a;
+    public final dsvx b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dswb(dsxb dsxbVar) {
+        this.a = dsxbVar;
+        this.b = new dsvx(dsxbVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final dsuy a(int i) {
+        return new dsuy(dsvc.a(i), new ejvr() { // from class: dsvy
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // defpackage.ejvr
+            public final Object apply(Object obj) {
+                throw new UnsupportedOperationException("Do not call attach()");
+            }
+        }, this.a, null);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Deprecated
+    public final dsuy b(final View view, int i) {
+        return new dsuy(dsvc.a(i), new ejvr() { // from class: dsvz
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // defpackage.ejvr
+            public final Object apply(Object obj) {
+                View view2 = view;
+                dsvd dsvdVar = (dsvd) obj;
+                dsvd dsvdVarC = dsvu.c(view2);
+                if (dsvdVarC == null) {
+                    dsvu.s(view2, dsvdVar);
+                    return dsvdVar;
+                }
+                if (!dsvdVarC.e()) {
+                    dsvdVarC.d(dsvdVar);
+                    return dsvdVarC;
+                }
+                dswb dswbVar = this.a;
+                if (dsvdVarC.f()) {
+                    dswbVar.a.d(new IllegalStateException("CVE is already impressed and cannot be replaced."));
+                    return dsvdVarC;
+                }
+                dswbVar.a.d(new IllegalStateException("CVE is already attached and cannot be replaced."));
+                return dsvdVarC;
+            }
+        }, this.a, null);
+    }
+}

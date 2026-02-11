@@ -1,0 +1,22 @@
+package defpackage;
+
+import j$.util.DesugarCollections;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dgwv implements dhgo {
+    public final List a = DesugarCollections.synchronizedList(new ArrayList());
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void a() {
+        Iterator it = this.a.iterator();
+        while (it.hasNext()) {
+            if (((dhgn) it.next()).p()) {
+                it.remove();
+            }
+        }
+    }
+}

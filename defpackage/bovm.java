@@ -1,0 +1,16 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes7.dex */
+public final class bovm extends dqyp {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dqyp
+    public final /* synthetic */ dqyj a() {
+        return new bovl(this);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void b(bvdj bvdjVar) {
+        ap(new dqty("data_upgrade_workers._id", 1, Integer.valueOf(bvdjVar == null ? 0 : bvdjVar.a())));
+    }
+}

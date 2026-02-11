@@ -1,0 +1,52 @@
+package defpackage;
+
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.Set;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class aha extends ajn {
+    public final int[] a;
+    private Integer b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        afb afbVar = new afb("VisibilityPermissionType");
+        afj afjVar = new afj("allRequiredPermissions");
+        afjVar.b(1);
+        afbVar.c(afjVar.a());
+        afbVar.a();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public aha(Set set) {
+        int[] iArr = new int[set.size()];
+        Iterator it = set.iterator();
+        int i = 0;
+        while (it.hasNext()) {
+            iArr[i] = ((Integer) it.next()).intValue();
+            i++;
+        }
+        this.a = iArr;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof aha) {
+            return Arrays.equals(this.a, ((aha) obj).a);
+        }
+        return false;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int hashCode() {
+        if (this.b == null) {
+            this.b = Integer.valueOf(Arrays.hashCode(this.a));
+        }
+        return this.b.intValue();
+    }
+}

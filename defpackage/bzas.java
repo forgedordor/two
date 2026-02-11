@@ -1,0 +1,16 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes7.dex */
+public final class bzas {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static int a(int i) {
+        return i - 1;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static String b(int i) {
+        int i2 = i - 1;
+        return i2 == a(5) ? "r" : i2 == a(3) ? "f" : i2 == a(9) ? "d" : i2 == a(17) ? "i" : i2 == a(33) ? "u" : i2 != a(65) ? "" : "a";
+    }
+}

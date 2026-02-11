@@ -1,0 +1,18 @@
+package org.bouncycastle.asn1.x509;
+
+import org.bouncycastle.asn1.ASN1ObjectIdentifier;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public class PolicyQualifierId extends ASN1ObjectIdentifier {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        new PolicyQualifierId("1.3.6.1.5.5.7.2.1");
+        new PolicyQualifierId("1.3.6.1.5.5.7.2.2");
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private PolicyQualifierId(String str) {
+        super(str);
+    }
+}

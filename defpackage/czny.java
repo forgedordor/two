@@ -1,0 +1,52 @@
+package defpackage;
+
+import android.net.Uri;
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.apps.messaging.shared.api.messaging.MessageId;
+import com.google.android.apps.messaging.shared.api.messaging.conversation.ConversationId;
+import com.google.android.apps.messaging.shared.datamodel.data.datatypes.ConversationIdType;
+import com.google.android.apps.messaging.shared.datamodel.data.datatypes.MessageIdType;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+final class czny extends cznw {
+    public static final Parcelable.Creator<czny> CREATOR = new cznx();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public czny(Uri uri, Uri uri2, String str, String str2, String str3, ConversationIdType conversationIdType, ConversationId conversationId, MessageIdType messageIdType, MessageId messageId) {
+        super(uri, uri2, str, str2, str3, conversationIdType, conversationId, messageIdType, messageId);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeParcelable(this.a, i);
+        parcel.writeParcelable(this.b, i);
+        parcel.writeString(this.c);
+        String str = this.d;
+        if (str == null) {
+            parcel.writeInt(1);
+        } else {
+            parcel.writeInt(0);
+            parcel.writeString(str);
+        }
+        String str2 = this.e;
+        if (str2 == null) {
+            parcel.writeInt(1);
+        } else {
+            parcel.writeInt(0);
+            parcel.writeString(str2);
+        }
+        parcel.writeParcelable(this.f, i);
+        parcel.writeParcelable(this.g, i);
+        parcel.writeParcelable(this.h, i);
+        parcel.writeParcelable(this.i, i);
+    }
+}

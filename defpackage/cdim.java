@@ -1,0 +1,22 @@
+package defpackage;
+
+import android.app.ForegroundServiceStartNotAllowedException;
+
+/* compiled from: PG */
+/* loaded from: classes7.dex */
+public final class cdim {
+    private static final cqce a = cqce.g("BugleNetwork", "ForegroundServiceStarter");
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void a(cdil cdilVar) {
+        if (!craf.e) {
+            cdilVar.a();
+            return;
+        }
+        try {
+            cdilVar.a();
+        } catch (ForegroundServiceStartNotAllowedException e) {
+            a.s("Failed to call foreground service starter", e);
+        }
+    }
+}

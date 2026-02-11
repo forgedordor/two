@@ -1,0 +1,14 @@
+package defpackage;
+
+import com.google.android.apps.messaging.ui.debug.cloudstore.d2d.D2dToolsActivity;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public final class cyao {
+    public final D2dToolsActivity a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public cyao(D2dToolsActivity d2dToolsActivity) {
+        this.a = d2dToolsActivity;
+    }
+}

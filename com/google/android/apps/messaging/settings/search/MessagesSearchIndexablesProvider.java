@@ -1,0 +1,13 @@
+package com.google.android.apps.messaging.settings.search;
+
+import defpackage.aiil;
+import defpackage.bxkv;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+public final class MessagesSearchIndexablesProvider extends bxkv<aiil> {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public MessagesSearchIndexablesProvider() {
+        super(aiil.class);
+    }
+}

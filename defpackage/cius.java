@@ -1,0 +1,21 @@
+package defpackage;
+
+import j$.util.Optional;
+
+/* compiled from: PG */
+/* loaded from: classes8.dex */
+public abstract class cius {
+    public abstract ciuu a();
+
+    public abstract Optional b();
+
+    public abstract Optional c();
+
+    public abstract void d(ciut ciutVar);
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final ciuu e() {
+        ejwl.b(c().isPresent() != b().isPresent(), "Either RcsGroupTelephonyData or ParseError must be present.");
+        return a();
+    }
+}

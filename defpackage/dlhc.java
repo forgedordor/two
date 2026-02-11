@@ -1,0 +1,38 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+final class dlhc extends fcyz implements fdat {
+    final /* synthetic */ fdce a;
+    final /* synthetic */ fdae b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public dlhc(fdce fdceVar, fdae fdaeVar, fcxy fcxyVar) {
+        super(2, fcxyVar);
+        this.a = fdceVar;
+        this.b = fdaeVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fdat
+    public final /* bridge */ /* synthetic */ Object a(Object obj, Object obj2) {
+        return ((dlhc) c((fdjx) obj, (fcxy) obj2)).b(fctx.a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyt
+    public final Object b(Object obj) throws Throwable {
+        fctl.b(obj);
+        if (this.a.a) {
+            this.b.invoke();
+        }
+        return fctx.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyt
+    public final fcxy c(Object obj, fcxy fcxyVar) {
+        return new dlhc(this.a, this.b, fcxyVar);
+    }
+}

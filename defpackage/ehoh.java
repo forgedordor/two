@@ -1,0 +1,44 @@
+package defpackage;
+
+import android.app.Activity;
+import android.content.Context;
+import android.content.ContextWrapper;
+import android.view.View;
+import defpackage.eyhq;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class ehoh {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static Context a(View view) {
+        if (view.getParent() instanceof View) {
+            return c(((View) view.getParent()).getContext(), eyhq.a.class, Activity.class);
+        }
+        return null;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static boolean b(Context context) {
+        Context contextC = c(context, eyhq.a.class);
+        if (contextC instanceof eyhq.a) {
+            eyhq.a aVar = (eyhq.a) contextC;
+            if (aVar.a != null && aVar.a().s) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private static Context c(Context context, Class... clsArr) {
+        loop0: while (context instanceof ContextWrapper) {
+            for (Class cls : clsArr) {
+                if (cls.isInstance(context)) {
+                    break loop0;
+                }
+            }
+            context = ((ContextWrapper) context).getBaseContext();
+        }
+        return context;
+    }
+}

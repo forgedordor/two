@@ -1,0 +1,16 @@
+package defpackage;
+
+import java.util.concurrent.ThreadFactory;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class rby implements ThreadFactory {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.concurrent.ThreadFactory
+    public final synchronized Thread newThread(Runnable runnable) {
+        Thread thread;
+        thread = new Thread(runnable, "glide-disk-lru-cache-thread");
+        thread.setPriority(1);
+        return thread;
+    }
+}

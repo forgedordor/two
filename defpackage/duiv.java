@@ -1,0 +1,40 @@
+package defpackage;
+
+import android.content.Context;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class duiv {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static duiu a(Context context, dtvq dtvqVar) {
+        try {
+            return duiu.a(context.getSharedPreferences("gms_icing_mdd_migrations", 0).getInt("mdd_file_key_version", duiu.NEW_FILE_KEY.d));
+        } catch (IllegalArgumentException unused) {
+            dtvqVar.a();
+            b(context);
+            return duiu.USE_CHECKSUM_ONLY;
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void b(Context context) {
+        context.getSharedPreferences("gms_icing_mdd_migrations", 0).edit().clear().commit();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static boolean c(Context context) {
+        return context.getSharedPreferences("gms_icing_mdd_migrations", 0).getBoolean("migrated_to_new_file_key", false);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static boolean d(Context context, duiu duiuVar) {
+        durt.c("%s: Setting FileKeyVersion to %s", "Migrations", duiuVar.name());
+        return context.getSharedPreferences("gms_icing_mdd_migrations", 0).edit().putInt("mdd_file_key_version", duiuVar.d).commit();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void e(Context context) {
+        durt.c("%s: Setting migration to new file key to %s", "Migrations", true);
+        context.getSharedPreferences("gms_icing_mdd_migrations", 0).edit().putBoolean("migrated_to_new_file_key", true).commit();
+    }
+}

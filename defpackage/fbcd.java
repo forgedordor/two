@@ -1,0 +1,13 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class fbcd implements fbcc {
+    public static final eaci a = eacj.d("45417687", "", "com.google.android.libraries.notifications.platform", fbbx.a);
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fbcc
+    public final String a() {
+        return (String) a.get();
+    }
+}

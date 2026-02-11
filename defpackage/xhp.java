@@ -1,0 +1,36 @@
+package defpackage;
+
+import j$.time.Instant;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+public final class xhp implements xhq {
+    public final Instant a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public xhp(Instant instant) {
+        this.a = instant;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof xhp) && fdbq.f(this.a, ((xhp) obj).a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int hashCode() {
+        Instant instant = this.a;
+        if (instant == null) {
+            return 0;
+        }
+        return instant.hashCode();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return "Succeeded(instantShown=" + this.a + ")";
+    }
+}

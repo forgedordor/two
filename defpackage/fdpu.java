@@ -1,0 +1,19 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class fdpu implements fdpl {
+    final /* synthetic */ Object a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public fdpu(Object obj) {
+        this.a = obj;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fdpl
+    public final Object a(fdpm fdpmVar, fcxy fcxyVar) {
+        Object objFO = fdpmVar.fO(this.a, fcxyVar);
+        return objFO == fcyl.a ? objFO : fctx.a;
+    }
+}

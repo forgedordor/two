@@ -1,0 +1,40 @@
+package j$.util.stream;
+
+import j$.util.Spliterator;
+import java.util.Comparator;
+
+/* loaded from: classes9.dex */
+public abstract class N3 implements Spliterator {
+    public int a;
+
+    @Override // j$.util.Spliterator
+    public final int characteristics() {
+        return 17488;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // j$.util.Spliterator
+    public final long estimateSize() {
+        return (-this.a) - 1;
+    }
+
+    @Override // j$.util.Spliterator
+    public final /* synthetic */ Comparator getComparator() {
+        return Spliterator.CC.$default$getComparator(this);
+    }
+
+    @Override // j$.util.Spliterator
+    public final /* synthetic */ long getExactSizeIfKnown() {
+        return Spliterator.CC.$default$getExactSizeIfKnown(this);
+    }
+
+    @Override // j$.util.Spliterator
+    public final /* synthetic */ boolean hasCharacteristics(int i) {
+        return Spliterator.CC.$default$hasCharacteristics(this, i);
+    }
+
+    @Override // j$.util.Spliterator
+    public final Spliterator trySplit() {
+        return null;
+    }
+}

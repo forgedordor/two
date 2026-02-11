@@ -1,0 +1,18 @@
+package defpackage;
+
+import android.content.Context;
+import java.util.concurrent.ExecutorService;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dgfn {
+    public static final dfny a = dfod.a(188714956);
+    public final Context b;
+    public final ExecutorService c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dgfn(Context context, ExecutorService executorService) {
+        this.b = context;
+        this.c = executorService;
+    }
+}

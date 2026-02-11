@@ -1,0 +1,32 @@
+package defpackage;
+
+import java.util.Iterator;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class ekgz extends ekqg {
+    final Iterator a;
+    Iterator b = ekix.a;
+    final /* synthetic */ ekhe c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ekgz(ekhe ekheVar) {
+        this.c = ekheVar;
+        this.a = ekheVar.map.values().listIterator();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        return this.b.hasNext() || this.a.hasNext();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.Iterator
+    public final Object next() {
+        if (!this.b.hasNext()) {
+            this.b = ((ekfn) this.a.next()).listIterator();
+        }
+        return this.b.next();
+    }
+}

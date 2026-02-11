@@ -1,0 +1,33 @@
+package defpackage;
+
+import java.io.IOException;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+final class dugo implements eora {
+    final /* synthetic */ dtqy a;
+    final /* synthetic */ dugr b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dugo(dugr dugrVar, dtqy dtqyVar) {
+        this.a = dtqyVar;
+        this.b = dugrVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.eora
+    public final /* bridge */ /* synthetic */ void b(Object obj) {
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.eora
+    public final void hi(Throwable th) {
+        durt.e(th, "%s: Unable to create symlink structure, cleaning up symlinks...", "FileGroupManager");
+        try {
+            dugr dugrVar = this.b;
+            dutx.f(dugrVar.a, dugrVar.i, this.a, dugrVar.f);
+        } catch (IOException e) {
+            durt.e(e, "%s: Unable to clean up symlink structure after failure", "FileGroupManager");
+        }
+    }
+}

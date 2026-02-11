@@ -1,0 +1,80 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class ejwt extends ejwi {
+    private static final long serialVersionUID = 0;
+    public final Object a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ejwt(Object obj) {
+        this.a = obj;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ejwi
+    public final ejwi a(ejwi ejwiVar) {
+        ejwiVar.getClass();
+        return this;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ejwi
+    public final ejwi b(ejvr ejvrVar) {
+        Object objApply = ejvrVar.apply(this.a);
+        objApply.getClass();
+        return new ejwt(objApply);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ejwi
+    public final Object c() {
+        return this.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ejwi
+    public final Object d(ejxr ejxrVar) {
+        ejxrVar.getClass();
+        return this.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ejwi
+    public final Object e(Object obj) {
+        obj.getClass();
+        return this.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ejwi
+    public final boolean equals(Object obj) {
+        if (obj instanceof ejwt) {
+            return this.a.equals(((ejwt) obj).a);
+        }
+        return false;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ejwi
+    public final Object f() {
+        return this.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ejwi
+    public final boolean g() {
+        return true;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ejwi
+    public final int hashCode() {
+        return this.a.hashCode() + 1502476572;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return "Optional.of(" + this.a.toString() + ")";
+    }
+}

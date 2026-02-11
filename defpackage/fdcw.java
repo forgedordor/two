@@ -1,0 +1,43 @@
+package defpackage;
+
+import androidx.car.app.model.Alert;
+
+/* JADX INFO: Access modifiers changed from: package-private */
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public class fdcw extends fdcv {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static final int a(double d) {
+        if (Double.isNaN(d)) {
+            throw new IllegalArgumentException("Cannot round NaN value.");
+        }
+        if (d > 2.147483647E9d) {
+            return Alert.DURATION_SHOW_INDEFINITELY;
+        }
+        if (d < -2.147483648E9d) {
+            return Integer.MIN_VALUE;
+        }
+        return (int) Math.round(d);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static final int b(float f) {
+        if (Float.isNaN(f)) {
+            throw new IllegalArgumentException("Cannot round NaN value.");
+        }
+        return Math.round(f);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static final long c(double d) {
+        if (Double.isNaN(d)) {
+            throw new IllegalArgumentException("Cannot round NaN value.");
+        }
+        return Math.round(d);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static final long d(float f) {
+        return fdcu.c(f);
+    }
+}

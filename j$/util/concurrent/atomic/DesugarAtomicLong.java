@@ -1,0 +1,18 @@
+package j$.util.concurrent.atomic;
+
+import java.util.concurrent.atomic.AtomicLong;
+import java.util.function.LongUnaryOperator;
+
+/* loaded from: classes9.dex */
+public class DesugarAtomicLong {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static long updateAndGet(AtomicLong atomicLong, LongUnaryOperator longUnaryOperator) {
+        long j;
+        long jApplyAsLong;
+        do {
+            j = atomicLong.get();
+            jApplyAsLong = longUnaryOperator.applyAsLong(j);
+        } while (!atomicLong.compareAndSet(j, jApplyAsLong));
+        return jApplyAsLong;
+    }
+}

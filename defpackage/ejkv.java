@@ -1,0 +1,23 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class ejkv extends Exception {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ejkv(Exception exc) {
+        super(exc);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    public ejkv(String str) {
+        super(str);
+    }
+
+    public ejkv(String str, Exception exc) {
+        super(str, exc);
+    }
+
+    public ejkv(String str, Throwable th) {
+        super(str, th);
+    }
+}

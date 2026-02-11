@@ -1,0 +1,37 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes7.dex */
+public final class bzax {
+    public final Exception a;
+    private final Object b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public bzax(Object obj, Exception exc) {
+        this.b = obj;
+        this.a = exc;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof bzax)) {
+            return false;
+        }
+        bzax bzaxVar = (bzax) obj;
+        return fdbq.f(this.b, bzaxVar.b) && fdbq.f(this.a, bzaxVar.a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int hashCode() {
+        Object obj = this.b;
+        return ((obj == null ? 0 : obj.hashCode()) * 31) + this.a.hashCode();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return "Failure(localRow=" + this.b + ", exception=" + this.a + ")";
+    }
+}

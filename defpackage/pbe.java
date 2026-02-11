@@ -1,0 +1,22 @@
+package defpackage;
+
+import android.os.Parcel;
+import android.os.Process;
+import android.util.Log;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class pbe {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static int a() {
+        try {
+            Parcel parcelObtain = Parcel.obtain();
+            Process.myUserHandle().writeToParcel(parcelObtain, 0);
+            parcelObtain.setDataPosition(0);
+            return parcelObtain.readInt();
+        } catch (Throwable unused) {
+            Log.d("ProfileInstaller", "Error when reading current user id. Selected default user id `0`.");
+            return 0;
+        }
+    }
+}

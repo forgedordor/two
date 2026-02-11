@@ -1,0 +1,22 @@
+package defpackage;
+
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import com.google.android.material.snackbar.BaseTransientBottomBar;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class eeuh extends AnimatorListenerAdapter {
+    final /* synthetic */ BaseTransientBottomBar a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public eeuh(BaseTransientBottomBar baseTransientBottomBar) {
+        this.a = baseTransientBottomBar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        this.a.g();
+    }
+}

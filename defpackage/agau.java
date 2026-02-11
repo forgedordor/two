@@ -1,0 +1,52 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+public final class agau implements afzx {
+    public final String a;
+    public final adx b;
+    public final Object c;
+    public final kun d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public agau(String str, adx adxVar, Object obj, kun kunVar) {
+        str.getClass();
+        adxVar.getClass();
+        this.a = str;
+        this.b = adxVar;
+        this.c = obj;
+        this.d = kunVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof agau)) {
+            return false;
+        }
+        agau agauVar = (agau) obj;
+        return fdbq.f(this.a, agauVar.a) && fdbq.f(this.b, agauVar.b) && fdbq.f(this.c, agauVar.c) && fdbq.f(this.d, agauVar.d);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int hashCode() {
+        int iHashCode = (this.a.hashCode() * 31) + this.b.hashCode();
+        Object obj = this.c;
+        int iHashCode2 = ((iHashCode * 31) + (obj == null ? 0 : obj.hashCode())) * 31;
+        kun kunVar = this.d;
+        return iHashCode2 + (kunVar != null ? kunVar.hashCode() : 0);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return "ActivityResult(key=" + this.a + ", contract=" + this.b + ", input=" + this.c + ", options=" + this.d + ")";
+    }
+
+    /* JADX DEBUG: Can't inline method, not implemented redirect type for insn: 0x0001: CONSTRUCTOR (r2v0 java.lang.String), (r3v0 adx), (r4v0 java.lang.Object), (null kun) A[MD:(java.lang.String, adx, java.lang.Object, kun):void (m)] (LINE:2) call: agau.<init>(java.lang.String, adx, java.lang.Object, kun):void type: THIS */
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    public /* synthetic */ agau(String str, adx adxVar, Object obj) {
+        this(str, adxVar, obj, null);
+    }
+}

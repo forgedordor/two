@@ -1,0 +1,30 @@
+package defpackage;
+
+import com.google.common.util.concurrent.ListenableFuture;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class ehjd implements eyif {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static ehlj a(final eheg ehegVar, final ebbw ebbwVar, ejwi ejwiVar) {
+        ehegVar.getClass();
+        return new ehlj() { // from class: ehiz
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // defpackage.ehlj
+            public final ListenableFuture a() {
+                if (!ehjc.a(ebbwVar)) {
+                    return eorv.a;
+                }
+                ListenableFuture listenableFutureE = ehegVar.e();
+                egoc.c(listenableFutureE, "Failed to obtain initial snapshot", new Object[0]);
+                return listenableFutureE;
+            }
+        };
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcsu
+    public final /* bridge */ /* synthetic */ Object b() {
+        throw null;
+    }
+}

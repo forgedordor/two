@@ -1,0 +1,20 @@
+package defpackage;
+
+import java.nio.charset.Charset;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class fbpp {
+    public static final Charset a = Charset.forName("US-ASCII");
+    public static final eldz b = fbrg.d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static fbrb a(String str, fbpo fbpoVar) {
+        boolean z = false;
+        if (!str.isEmpty() && str.charAt(0) == ':') {
+            z = true;
+        }
+        int i = fbrb.d;
+        return new fbre(str, z, fbpoVar);
+    }
+}

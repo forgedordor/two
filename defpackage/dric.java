@@ -1,0 +1,46 @@
+package defpackage;
+
+import android.content.Context;
+import android.content.SharedPreferences;
+import android.os.StrictMode;
+import java.util.concurrent.TimeUnit;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dric {
+    public final SharedPreferences a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        TimeUnit.HOURS.toMillis(24L);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private dric(SharedPreferences sharedPreferences) {
+        this.a = sharedPreferences;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static dric a(Context context) {
+        Context applicationContext = context.getApplicationContext();
+        StrictMode.ThreadPolicy threadPolicyAllowThreadDiskReads = StrictMode.allowThreadDiskReads();
+        try {
+            SharedPreferences sharedPreferences = applicationContext.getSharedPreferences("com.google.android.libraries.hats20", 0);
+            StrictMode.setThreadPolicy(threadPolicyAllowThreadDiskReads);
+            return new dric(sharedPreferences);
+        } catch (Throwable th) {
+            StrictMode.setThreadPolicy(threadPolicyAllowThreadDiskReads);
+            throw th;
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static String b(String str, String str2) {
+        return a.q(str2, str, "_");
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final void c(String str) {
+        this.a.edit().remove(b(str, "EXPIRATION_DATE")).remove(b(str, "RESPONSE_CODE")).remove(b(str, "CONTENT")).apply();
+    }
+}

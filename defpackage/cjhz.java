@@ -1,0 +1,12 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes8.dex */
+final class cjhz implements evsy {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.evsy
+    public final /* bridge */ /* synthetic */ Object a(int i) {
+        cjhb cjhbVarB = cjhb.b(i);
+        return cjhbVarB == null ? cjhb.DISPOSITION_NOTIFICATION_TYPE_UNKNOWN : cjhbVarB;
+    }
+}

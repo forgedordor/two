@@ -1,0 +1,34 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes8.dex */
+public final class cgrh implements cgkq {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.cgkq
+    public final /* bridge */ /* synthetic */ cgkl a(Object obj) {
+        cgrk cgrkVar = (cgrk) obj;
+        cgrkVar.getClass();
+        cgkk cgkkVar = (cgkk) cgkl.a.createBuilder();
+        cgkkVar.copyOnWrite();
+        cgkl cgklVar = (cgkl) cgkkVar.instance;
+        cgklVar.d = cgrkVar;
+        cgklVar.c = 4;
+        evsn evsnVarBuild = cgkkVar.build();
+        evsnVarBuild.getClass();
+        return (cgkl) evsnVarBuild;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.cgkq
+    public final /* bridge */ /* synthetic */ Object c(cgkl cgklVar) {
+        cgklVar.getClass();
+        cgrk cgrkVar = cgklVar.c == 4 ? (cgrk) cgklVar.d : cgrk.a;
+        cgrkVar.getClass();
+        return cgrkVar;
+    }
+
+    @Override // defpackage.cgkq
+    public final /* synthetic */ ekgb b(ekgb ekgbVar) {
+        return ekgbVar;
+    }
+}

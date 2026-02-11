@@ -1,0 +1,26 @@
+package defpackage;
+
+import java.io.PrintWriter;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public interface dgtw extends dgtu, dfvy {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        dfnv.b("use_jibe_factory_destroy_alternative");
+    }
+
+    void destroyRcsEngine();
+
+    void dumpState(PrintWriter printWriter);
+
+    void initializeRcsEngineForBugle();
+
+    void onSimAbsent();
+
+    void onSimLoaded(boolean z);
+
+    void shutdown();
+
+    void stop(dezf dezfVar);
+}

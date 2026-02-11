@@ -1,0 +1,19 @@
+package defpackage;
+
+import java.util.Random;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class ejwv extends Random {
+    private static final long serialVersionUID = 898001275432099254L;
+    private final boolean a = true;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.Random
+    public final void setSeed(long j) {
+        if (this.a) {
+            throw new UnsupportedOperationException("Setting the seed on the shared Random object is not permitted");
+        }
+        super.setSeed(j);
+    }
+}

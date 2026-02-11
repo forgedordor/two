@@ -1,0 +1,36 @@
+package defpackage;
+
+import com.android.vcard.VCardConstants;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dkgv {
+    public static final dkgv a;
+    public static final dkgv b;
+    public static final dkgv c;
+    private static final /* synthetic */ dkgv[] d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        dkgv dkgvVar = new dkgv("START", 0);
+        a = dkgvVar;
+        dkgv dkgvVar2 = new dkgv("CENTER", 1);
+        b = dkgvVar2;
+        dkgv dkgvVar3 = new dkgv(VCardConstants.PROPERTY_END, 2);
+        c = dkgvVar3;
+        dkgv[] dkgvVarArr = {dkgvVar, dkgvVar2, dkgvVar3};
+        d = dkgvVarArr;
+        fczb.a(dkgvVarArr);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private dkgv(String str, int i) {
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static dkgv[] values() {
+        return (dkgv[]) d.clone();
+    }
+}

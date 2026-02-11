@@ -1,0 +1,68 @@
+package com.google.android.gms.auth.proximity;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
+import defpackage.dbvx;
+import defpackage.dclw;
+import java.util.Arrays;
+import java.util.Locale;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public class Role extends AbstractSafeParcelable implements Comparable<Role> {
+    public static final Parcelable.Creator<Role> CREATOR = new dbvx();
+    public final int a;
+    public final String b;
+    public final int c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public Role(int i, String str, int i2) {
+        this.a = i;
+        this.b = str;
+        this.c = i2;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX DEBUG: Method arguments types fixed to match base method, original types: [java.lang.Object] */
+    @Override // java.lang.Comparable
+    public final /* bridge */ /* synthetic */ int compareTo(Role role) {
+        Role role2 = role;
+        int iCompareTo = this.b.compareTo(role2.b);
+        return iCompareTo != 0 ? iCompareTo : this.c - role2.c;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final boolean equals(Object obj) {
+        if (obj != null) {
+            if (obj.getClass().equals(getClass())) {
+                Role role = (Role) obj;
+                if (role.a == this.a && role.b.equals(this.b) && role.c == this.c) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{Integer.valueOf(this.a), Integer.valueOf(this.b.hashCode()), Integer.valueOf(this.c)});
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return String.format(Locale.US, "Role{featureName=%s, connectionMode=%d}", this.b, Integer.valueOf(this.c));
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        String str = this.b;
+        int iA = dclw.a(parcel);
+        dclw.m(parcel, 1, str, false);
+        dclw.i(parcel, 2, this.c);
+        dclw.i(parcel, 1000, this.a);
+        dclw.c(parcel, iA);
+    }
+}

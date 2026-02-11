@@ -1,0 +1,22 @@
+package defpackage;
+
+import java.util.Iterator;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class ekin extends ekeh {
+    final /* synthetic */ Iterable a;
+    final /* synthetic */ ejwm b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ekin(Iterable iterable, ejwm ejwmVar) {
+        this.a = iterable;
+        this.b = ejwmVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.lang.Iterable
+    public final Iterator iterator() {
+        return ekjc.c(this.a.iterator(), this.b);
+    }
+}

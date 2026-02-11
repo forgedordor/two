@@ -1,0 +1,34 @@
+package defpackage;
+
+import android.content.Context;
+import java.util.List;
+import java.util.concurrent.Callable;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class lax implements Callable {
+    final /* synthetic */ String a;
+    final /* synthetic */ Context b;
+    final /* synthetic */ List c;
+    final /* synthetic */ int d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public lax(String str, Context context, List list, int i) {
+        this.a = str;
+        this.b = context;
+        this.c = list;
+        this.d = i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX DEBUG: Method merged with bridge method: call()Ljava/lang/Object; */
+    @Override // java.util.concurrent.Callable
+    /* renamed from: a, reason: merged with bridge method [inline-methods] */
+    public final laz call() {
+        try {
+            return lba.a(this.a, this.b, this.c, this.d);
+        } catch (Throwable unused) {
+            return new laz(-3);
+        }
+    }
+}

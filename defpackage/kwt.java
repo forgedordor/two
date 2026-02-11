@@ -1,0 +1,25 @@
+package defpackage;
+
+import android.app.Notification;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class kwt {
+    final String a;
+    final int b;
+    final String c;
+    final Notification d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public kwt(String str, int i, String str2, Notification notification) {
+        this.a = str;
+        this.b = i;
+        this.c = str2;
+        this.d = notification;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return "NotifyTask[packageName:" + this.a + ", id:" + this.b + ", tag:" + this.c + "]";
+    }
+}

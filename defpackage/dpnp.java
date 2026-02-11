@@ -1,0 +1,30 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+final class dpnp implements fdat {
+    final /* synthetic */ dpnq a;
+    final /* synthetic */ dpmg b;
+    final /* synthetic */ long c;
+    final /* synthetic */ dpnr d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dpnp(dpnq dpnqVar, dpmg dpmgVar, long j, dpnr dpnrVar) {
+        this.a = dpnqVar;
+        this.b = dpmgVar;
+        this.c = j;
+        this.d = dpnrVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fdat
+    public final /* bridge */ /* synthetic */ Object a(Object obj, Object obj2) {
+        hml hmlVar = (hml) obj;
+        if ((((Number) obj2).intValue() & 3) == 2 && hmlVar.I()) {
+            hmlVar.s();
+        } else {
+            this.a.k(this.b, this.c, this.d, hmlVar);
+        }
+        return fctx.a;
+    }
+}

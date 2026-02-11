@@ -1,0 +1,21 @@
+package defpackage;
+
+import android.os.DeadObjectException;
+import android.os.RemoteException;
+import com.google.android.gms.common.api.Status;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+final class dcrn {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static dcff a(Exception exc, int i, String str) {
+        dcff dcffVar = new dcff(new Status(i, str.concat(exc.getMessage() == null ? "" : ": ".concat(String.valueOf(exc.getMessage())))));
+        dcffVar.initCause(exc);
+        return dcffVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static dcff b(RemoteException remoteException, String str) {
+        return a(remoteException, true != (remoteException instanceof DeadObjectException) ? 19 : 20, str);
+    }
+}

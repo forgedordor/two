@@ -1,0 +1,15 @@
+package defpackage;
+
+import com.google.common.util.concurrent.ListenableFuture;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+final class eyjb implements eooz {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.eooz
+    public final /* bridge */ /* synthetic */ ListenableFuture a(Object obj) {
+        Throwable th = (Throwable) obj;
+        th.getClass();
+        return eork.i(new eyio(th));
+    }
+}

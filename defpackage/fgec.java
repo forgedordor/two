@@ -1,0 +1,24 @@
+package defpackage;
+
+import android.os.Process;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+final class fgec implements Runnable {
+    final /* synthetic */ Runnable a;
+    final /* synthetic */ fged b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public fgec(fged fgedVar, Runnable runnable) {
+        this.a = runnable;
+        this.b = fgedVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.lang.Runnable
+    public final void run() throws SecurityException, IllegalArgumentException {
+        Thread.currentThread().setName("JavaCronetEngine");
+        Process.setThreadPriority(this.b.a);
+        this.a.run();
+    }
+}

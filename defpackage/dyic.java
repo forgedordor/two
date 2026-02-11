@@ -1,0 +1,20 @@
+package defpackage;
+
+import android.content.Context;
+import android.graphics.drawable.Drawable;
+import android.graphics.drawable.LayerDrawable;
+import android.graphics.drawable.ShapeDrawable;
+import android.graphics.drawable.shapes.OvalShape;
+import com.google.android.apps.messaging.R;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class dyic {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static Drawable a(Context context, int i, int i2) {
+        Drawable drawableA = dyqw.a(context, R.drawable.badge_exclamation_vd, i);
+        ShapeDrawable shapeDrawable = new ShapeDrawable(new OvalShape());
+        dyqw.c(shapeDrawable, i2);
+        return new LayerDrawable(new Drawable[]{shapeDrawable, drawableA});
+    }
+}

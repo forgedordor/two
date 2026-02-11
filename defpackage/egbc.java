@@ -1,0 +1,24 @@
+package defpackage;
+
+import android.content.Intent;
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class egbc implements Parcelable.Creator {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        Class<?> cls = getClass();
+        int i = parcel.readInt();
+        int i2 = parcel.readInt();
+        return new egao(i == 1, i2 == 1, (Intent) parcel.readParcelable(cls.getClassLoader()));
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new egbd[i];
+    }
+}

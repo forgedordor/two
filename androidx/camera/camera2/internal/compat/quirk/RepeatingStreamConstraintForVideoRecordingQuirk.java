@@ -1,0 +1,13 @@
+package androidx.camera.camera2.internal.compat.quirk;
+
+import android.os.Build;
+import defpackage.bls;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public class RepeatingStreamConstraintForVideoRecordingQuirk implements bls {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static boolean a() {
+        return "Huawei".equalsIgnoreCase(Build.BRAND) && "mha-l29".equalsIgnoreCase(Build.MODEL);
+    }
+}

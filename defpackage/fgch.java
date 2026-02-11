@@ -1,0 +1,48 @@
+package defpackage;
+
+import java.nio.ByteBuffer;
+import org.chromium.net.impl.CronetBidirectionalStream;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class fgch implements Runnable {
+    public ByteBuffer a;
+    public boolean b;
+    final /* synthetic */ CronetBidirectionalStream c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public fgch(CronetBidirectionalStream cronetBidirectionalStream) {
+        this.c = cronetBidirectionalStream;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.lang.Runnable
+    public final void run() {
+        try {
+            ByteBuffer byteBuffer = this.a;
+            this.a = null;
+            CronetBidirectionalStream cronetBidirectionalStream = this.c;
+            synchronized (cronetBidirectionalStream.l) {
+                if (cronetBidirectionalStream.g()) {
+                    return;
+                }
+                boolean z = false;
+                if (this.b) {
+                    cronetBidirectionalStream.q = 4;
+                    if (cronetBidirectionalStream.r == 10) {
+                        z = true;
+                    }
+                } else {
+                    cronetBidirectionalStream.q = 2;
+                }
+                CronetBidirectionalStream cronetBidirectionalStream2 = this.c;
+                cronetBidirectionalStream2.b.onReadCompleted(cronetBidirectionalStream2, cronetBidirectionalStream2.s, byteBuffer, this.b);
+                if (z) {
+                    cronetBidirectionalStream2.c();
+                }
+            }
+        } catch (Exception e) {
+            this.c.e(e);
+        }
+    }
+}

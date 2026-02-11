@@ -1,0 +1,23 @@
+package defpackage;
+
+import com.google.chat.smartmessaging.smartreply.android.models.assistant.IntentClassifierJni;
+import java.util.concurrent.atomic.AtomicLong;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class ejmg extends IntentClassifierJni {
+    public final AtomicLong a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ejmg(long j) {
+        this.a = new AtomicLong(j);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    protected final void finalize() {
+        long andSet = this.a.getAndSet(0L);
+        if (andSet != 0) {
+            IntentClassifierJni.nativeDestroy(andSet);
+        }
+    }
+}

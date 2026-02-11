@@ -1,0 +1,21 @@
+package defpackage;
+
+import java.util.AbstractSet;
+import java.util.Collection;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+abstract class ekpe<E> extends AbstractSet<E> {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractSet, java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public boolean removeAll(Collection<?> collection) {
+        return ekpg.m(this, collection);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public boolean retainAll(Collection<?> collection) {
+        collection.getClass();
+        return super.retainAll(collection);
+    }
+}

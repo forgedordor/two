@@ -1,0 +1,16 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final /* synthetic */ class eqgl {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static /* synthetic */ eqhr a(ahkq ahkqVar, eqfy eqfyVar, eqcb eqcbVar, eqfw eqfwVar, eqfh eqfhVar, int i) {
+        if ((i & 4) != 0) {
+            eqfwVar = eqgm.a;
+        }
+        if ((i & 8) != 0) {
+            eqfhVar = new eqgn();
+        }
+        return ahkqVar.a(eqfyVar, eqcbVar, eqfwVar, eqfhVar);
+    }
+}

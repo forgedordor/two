@@ -1,0 +1,61 @@
+package defpackage;
+
+import android.graphics.drawable.Drawable;
+import android.support.v7.widget.ActionMenuView;
+import android.support.v7.widget.Toolbar;
+import android.text.TextUtils;
+import android.view.View;
+import android.widget.ImageButton;
+import android.widget.TextView;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class eemj {
+    public static final Comparator a = new eemi();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static ActionMenuView a(Toolbar toolbar) {
+        for (int i = 0; i < toolbar.getChildCount(); i++) {
+            View childAt = toolbar.getChildAt(i);
+            if (childAt instanceof ActionMenuView) {
+                return (ActionMenuView) childAt;
+            }
+        }
+        return null;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static ImageButton b(Toolbar toolbar) {
+        Drawable drawableE = toolbar.e();
+        if (drawableE != null) {
+            for (int i = 0; i < toolbar.getChildCount(); i++) {
+                View childAt = toolbar.getChildAt(i);
+                if (childAt instanceof ImageButton) {
+                    ImageButton imageButton = (ImageButton) childAt;
+                    if (imageButton.getDrawable() == drawableE) {
+                        return imageButton;
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static List c(Toolbar toolbar, CharSequence charSequence) {
+        ArrayList arrayList = new ArrayList();
+        for (int i = 0; i < toolbar.getChildCount(); i++) {
+            View childAt = toolbar.getChildAt(i);
+            if (childAt instanceof TextView) {
+                TextView textView = (TextView) childAt;
+                if (TextUtils.equals(textView.getText(), charSequence)) {
+                    arrayList.add(textView);
+                }
+            }
+        }
+        return arrayList;
+    }
+}

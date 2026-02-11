@@ -1,0 +1,34 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+public final class zoc extends fcyz implements fdat {
+    final /* synthetic */ zog a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zoc(zog zogVar, fcxy fcxyVar) {
+        super(2, fcxyVar);
+        this.a = zogVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fdat
+    public final /* bridge */ /* synthetic */ Object a(Object obj, Object obj2) {
+        return ((zoc) c((fdjx) obj, (fcxy) obj2)).b(fctx.a);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyt
+    public final Object b(Object obj) throws Throwable {
+        fctl.b(obj);
+        this.a.a.c("Bugle.Conv2.Paging.ErrorRecovery");
+        return fctx.a;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcyt
+    public final fcxy c(Object obj, fcxy fcxyVar) {
+        return new zoc(this.a, fcxyVar);
+    }
+}

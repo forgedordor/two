@@ -1,0 +1,95 @@
+package com.google.android.libraries.compose.tenor.rest;
+
+import defpackage.fdbq;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final class Category {
+    private final String image;
+    private final String name;
+    private final String searchterm;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public Category(String str, String str2, String str3) {
+        str.getClass();
+        str2.getClass();
+        str3.getClass();
+        this.name = str;
+        this.searchterm = str2;
+        this.image = str3;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static /* synthetic */ Category copy$default(Category category, String str, String str2, String str3, int i, Object obj) {
+        if ((i & 1) != 0) {
+            str = category.name;
+        }
+        if ((i & 2) != 0) {
+            str2 = category.searchterm;
+        }
+        if ((i & 4) != 0) {
+            str3 = category.image;
+        }
+        return category.copy(str, str2, str3);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String component1() {
+        return this.name;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String component2() {
+        return this.searchterm;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String component3() {
+        return this.image;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final Category copy(String str, String str2, String str3) {
+        str.getClass();
+        str2.getClass();
+        str3.getClass();
+        return new Category(str, str2, str3);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof Category)) {
+            return false;
+        }
+        Category category = (Category) obj;
+        return fdbq.f(this.name, category.name) && fdbq.f(this.searchterm, category.searchterm) && fdbq.f(this.image, category.image);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String getImage() {
+        return this.image;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String getName() {
+        return this.name;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String getSearchterm() {
+        return this.searchterm;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public int hashCode() {
+        return (((this.name.hashCode() * 31) + this.searchterm.hashCode()) * 31) + this.image.hashCode();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public String toString() {
+        return "Category(name=" + this.name + ", searchterm=" + this.searchterm + ", image=" + this.image + ")";
+    }
+}

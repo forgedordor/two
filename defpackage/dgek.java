@@ -1,0 +1,28 @@
+package defpackage;
+
+import android.os.Message;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+final class dgek extends dgdq {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dgek(dgfg dgfgVar) {
+        super(dgfgVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dfna, defpackage.dfmy
+    public final String a() {
+        return "DisabledState";
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.dgdq, defpackage.dfna, defpackage.dfmy
+    public final boolean e(Message message) {
+        int i = message.what;
+        if (i == 4 || i == 7 || i == 8) {
+            return true;
+        }
+        return super.e(message);
+    }
+}

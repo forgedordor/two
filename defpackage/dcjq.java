@@ -1,0 +1,12 @@
+package defpackage;
+
+import com.google.android.gms.common.api.Status;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public final class dcjq {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static dcff a(Status status) {
+        return status.c() ? new dcfv(status) : new dcff(status);
+    }
+}

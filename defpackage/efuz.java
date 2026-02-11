@@ -1,0 +1,27 @@
+package defpackage;
+
+import android.text.Selection;
+import android.text.Spannable;
+import android.text.method.LinkMovementMethod;
+import android.view.MotionEvent;
+import android.widget.TextView;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class efuz extends LinkMovementMethod {
+    public boolean a = false;
+    public MotionEvent b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.text.method.LinkMovementMethod, android.text.method.ScrollingMovementMethod, android.text.method.BaseMovementMethod, android.text.method.MovementMethod
+    public final boolean onTouchEvent(TextView textView, Spannable spannable, MotionEvent motionEvent) {
+        this.b = motionEvent;
+        boolean zOnTouchEvent = super.onTouchEvent(textView, spannable, motionEvent);
+        if (motionEvent.getAction() == 0) {
+            this.a = Selection.getSelectionStart(spannable) != -1;
+            return zOnTouchEvent;
+        }
+        this.a = zOnTouchEvent;
+        return zOnTouchEvent;
+    }
+}

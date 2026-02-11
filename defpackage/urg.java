@@ -1,0 +1,17 @@
+package defpackage;
+
+import com.google.android.apps.messaging.shared.datamodel.databasegen.tabledefinitions.ParticipantsTable;
+import com.google.android.ims.rcsservice.businessinfo.BusinessInfoData;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+final class urg {
+    public final ParticipantsTable.BindData a;
+    public final BusinessInfoData b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public urg(ParticipantsTable.BindData bindData, BusinessInfoData businessInfoData) {
+        this.a = bindData;
+        this.b = businessInfoData;
+    }
+}

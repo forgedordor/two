@@ -1,0 +1,17 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public abstract class edqx {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static edqx d(int i) {
+        int i2 = ekgb.d;
+        return new edqj(ekoe.a, i, ejud.a);
+    }
+
+    public abstract ejwi a();
+
+    public abstract ekgb b();
+
+    public abstract int c();
+}

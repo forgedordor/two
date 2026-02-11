@@ -1,0 +1,54 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public enum elhk implements evst {
+    TRANSPORT_OTHER(0),
+    TRANSPORT_BLUETOOTH(1),
+    TRANSPORT_CELLULAR(2),
+    TRANSPORT_ETHERNET(3),
+    TRANSPORT_VPN(4),
+    TRANSPORT_WIFI(5);
+
+    public final int g;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    elhk(int i) {
+        this.g = i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static elhk b(int i) {
+        if (i == 0) {
+            return TRANSPORT_OTHER;
+        }
+        if (i == 1) {
+            return TRANSPORT_BLUETOOTH;
+        }
+        if (i == 2) {
+            return TRANSPORT_CELLULAR;
+        }
+        if (i == 3) {
+            return TRANSPORT_ETHERNET;
+        }
+        if (i == 4) {
+            return TRANSPORT_VPN;
+        }
+        if (i != 5) {
+            return null;
+        }
+        return TRANSPORT_WIFI;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.evst
+    public final int a() {
+        return this.g;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.lang.Enum
+    public final String toString() {
+        return Integer.toString(this.g);
+    }
+}

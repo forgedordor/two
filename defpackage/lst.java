@@ -1,0 +1,34 @@
+package defpackage;
+
+import android.content.Context;
+import android.support.v4.app.FragmentContainerView;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class lst implements fdap {
+    private final int a;
+    private FragmentContainerView b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public lst(int i) {
+        this.a = i;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final FragmentContainerView a() {
+        FragmentContainerView fragmentContainerView = this.b;
+        if (fragmentContainerView != null) {
+            return fragmentContainerView;
+        }
+        throw new IllegalStateException("AndroidView has not created a container for " + this.a + " yet");
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fdap
+    public final /* bridge */ /* synthetic */ Object invoke(Object obj) {
+        FragmentContainerView fragmentContainerView = new FragmentContainerView((Context) obj);
+        fragmentContainerView.setId(this.a);
+        this.b = fragmentContainerView;
+        return fragmentContainerView;
+    }
+}

@@ -1,0 +1,19 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class lrs {
+    public final long a;
+    public final long b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public lrs(long j, long j2) {
+        this.a = j2 == 0 ? 0L : j;
+        this.b = j2 == 0 ? 1L : j2;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final String toString() {
+        return this.a + "/" + this.b;
+    }
+}

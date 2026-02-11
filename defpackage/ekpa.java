@@ -1,0 +1,48 @@
+package defpackage;
+
+import java.util.Iterator;
+import java.util.Set;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class ekpa extends ekao {
+    final /* synthetic */ Iterator a;
+    final /* synthetic */ Set b;
+    final /* synthetic */ Iterator c;
+    final /* synthetic */ Set d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ekpa(Iterator it, Set set, Iterator it2, Set set2) {
+        this.a = it;
+        this.b = set;
+        this.c = it2;
+        this.d = set2;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ekao
+    public final Object a() {
+        Set set;
+        Object next;
+        Set set2;
+        Object next2;
+        do {
+            Iterator it = this.a;
+            if (!it.hasNext()) {
+                do {
+                    Iterator it2 = this.c;
+                    if (!it2.hasNext()) {
+                        b();
+                        return null;
+                    }
+                    set = this.d;
+                    next = it2.next();
+                } while (set.contains(next));
+                return next;
+            }
+            set2 = this.b;
+            next2 = it.next();
+        } while (set2.contains(next2));
+        return next2;
+    }
+}

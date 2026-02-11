@@ -1,0 +1,27 @@
+package defpackage;
+
+import android.content.ComponentName;
+import android.content.Context;
+import android.net.Uri;
+import android.os.Bundle;
+import java.util.ArrayList;
+import java.util.List;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+public final class fela implements fekj {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fekj
+    public final List a() {
+        return new ArrayList(0);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fekj
+    public final void b(Context context, ComponentName componentName, int i) {
+        Bundle bundle = new Bundle();
+        bundle.putInt("app_badge_count", i);
+        bundle.putString("app_badge_component_name", componentName.flattenToString());
+        context.getContentResolver().call(Uri.parse("content://com.android.launcher3.cornermark.unreadbadge"), "setAppUnreadCount", (String) null, bundle);
+    }
+}

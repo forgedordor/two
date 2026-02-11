@@ -1,0 +1,23 @@
+package j$.util.stream;
+
+import j$.util.Spliterator;
+import j$.util.Spliterators;
+import java.util.function.Consumer;
+
+/* loaded from: classes9.dex */
+public final class Y0 extends Z0 {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // j$.util.stream.G0
+    public final /* bridge */ /* synthetic */ void f(Object[] objArr, int i) {
+    }
+
+    @Override // j$.util.stream.G0
+    public final /* bridge */ /* synthetic */ void forEach(Consumer consumer) {
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // j$.util.stream.G0
+    public final Spliterator spliterator() {
+        return Spliterators.a;
+    }
+}

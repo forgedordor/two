@@ -1,0 +1,22 @@
+package defpackage;
+
+import com.google.android.rcs.client.messaging.data.TraceId;
+import java.util.UUID;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public abstract class efla {
+    public abstract TraceId a();
+
+    public abstract String b();
+
+    public abstract void c(String str);
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final TraceId d() {
+        if (ejwk.c(b())) {
+            c(UUID.randomUUID().toString());
+        }
+        return a();
+    }
+}

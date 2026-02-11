@@ -1,0 +1,27 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+final class ji extends lfp {
+    final /* synthetic */ jj a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ji(jj jjVar) {
+        this.a = jjVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.lfp, defpackage.lfo
+    public final void a() {
+        jz jzVar = this.a.a;
+        jzVar.s.setAlpha(1.0f);
+        jzVar.v.d(null);
+        jzVar.v = null;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.lfp, defpackage.lfo
+    public final void b() {
+        this.a.a.s.setVisibility(0);
+    }
+}

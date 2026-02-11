@@ -1,0 +1,16 @@
+package defpackage;
+
+import android.os.Parcelable;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public final class dahl {
+    final int a;
+    final Parcelable b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dahl(int i, Parcelable parcelable) {
+        this.a = i;
+        this.b = parcelable;
+    }
+}

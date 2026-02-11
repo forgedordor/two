@@ -1,0 +1,33 @@
+package defpackage;
+
+import java.lang.reflect.Field;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class ekor {
+    private final Field a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ekor(Field field) {
+        this.a = field;
+        field.setAccessible(true);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final void a(Object obj, int i) throws IllegalAccessException, IllegalArgumentException {
+        try {
+            this.a.set(obj, Integer.valueOf(i));
+        } catch (IllegalAccessException e) {
+            throw new AssertionError(e);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final void b(Object obj, Object obj2) throws IllegalAccessException, IllegalArgumentException {
+        try {
+            this.a.set(obj, obj2);
+        } catch (IllegalAccessException e) {
+            throw new AssertionError(e);
+        }
+    }
+}

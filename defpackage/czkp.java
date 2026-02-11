@@ -1,0 +1,25 @@
+package defpackage;
+
+import android.view.animation.Animation;
+import android.view.animation.Transformation;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+final class czkp extends Animation {
+    public float a = 1.0f;
+    public float b = 1.0f;
+    final /* synthetic */ czkq c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public czkp(czkq czkqVar) {
+        this.c = czkqVar;
+        setFillAfter(true);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.view.animation.Animation
+    protected final void applyTransformation(float f, Transformation transformation) {
+        float f2 = this.a;
+        this.c.m = (int) (f2 + ((this.b - f2) * f));
+    }
+}

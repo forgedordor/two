@@ -1,0 +1,30 @@
+package j$.time;
+
+import j$.time.temporal.ChronoUnit;
+
+/* loaded from: classes9.dex */
+public abstract /* synthetic */ class b {
+    public static final /* synthetic */ int[] a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        int[] iArr = new int[ChronoUnit.values().length];
+        a = iArr;
+        try {
+            iArr[ChronoUnit.NANOS.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            a[ChronoUnit.MICROS.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            a[ChronoUnit.MILLIS.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            a[ChronoUnit.SECONDS.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+    }
+}

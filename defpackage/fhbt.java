@@ -1,0 +1,30 @@
+package defpackage;
+
+import java.lang.annotation.Annotation;
+import java.lang.reflect.ParameterizedType;
+import java.lang.reflect.Type;
+
+/* compiled from: PG */
+/* loaded from: classes6.dex */
+final class fhbt extends fhbl {
+    static final fhbl a = new fhbt();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fhbl
+    public final fhbm<?, ?> get(Type type, Annotation[] annotationArr, fhdy fhdyVar) {
+        if (getRawType(type) != iy$$ExternalSyntheticApiModelOutline3.m528m()) {
+            return null;
+        }
+        if (!(type instanceof ParameterizedType)) {
+            throw new IllegalStateException("CompletableFuture return type must be parameterized as CompletableFuture<Foo> or CompletableFuture<? extends Foo>");
+        }
+        Type parameterUpperBound = getParameterUpperBound(0, (ParameterizedType) type);
+        if (getRawType(parameterUpperBound) != fhdv.class) {
+            return new fhbp(parameterUpperBound);
+        }
+        if (parameterUpperBound instanceof ParameterizedType) {
+            return new fhbs(getParameterUpperBound(0, (ParameterizedType) parameterUpperBound));
+        }
+        throw new IllegalStateException("Response must be parameterized as Response<Foo> or Response<? extends Foo>");
+    }
+}

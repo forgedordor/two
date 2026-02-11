@@ -1,0 +1,19 @@
+package defpackage;
+
+import java.io.Closeable;
+import java.io.IOException;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public final class deup {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void a(Closeable closeable) throws IOException {
+        if (closeable == null) {
+            return;
+        }
+        try {
+            closeable.close();
+        } catch (IOException unused) {
+        }
+    }
+}

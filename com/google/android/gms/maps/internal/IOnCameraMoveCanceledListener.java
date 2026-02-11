@@ -1,0 +1,58 @@
+package com.google.android.gms.maps.internal;
+
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
+import com.google.android.aidl.BaseProxy;
+import com.google.android.aidl.BaseStub;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public interface IOnCameraMoveCanceledListener extends IInterface {
+
+    /* compiled from: PG */
+    public static abstract class Stub extends BaseStub implements IOnCameraMoveCanceledListener {
+        static final int TRANSACTION_onCameraMoveCanceled = 1;
+
+        /* compiled from: PG */
+        public static class Proxy extends BaseProxy implements IOnCameraMoveCanceledListener {
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            public Proxy(IBinder iBinder) {
+                super(iBinder, "com.google.android.gms.maps.internal.IOnCameraMoveCanceledListener");
+            }
+
+            /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+            @Override // com.google.android.gms.maps.internal.IOnCameraMoveCanceledListener
+            public void onCameraMoveCanceled() {
+                transactAndReadExceptionReturnVoid(1, obtainAndWriteInterfaceToken());
+            }
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+        public Stub() {
+            super("com.google.android.gms.maps.internal.IOnCameraMoveCanceledListener");
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+        public static IOnCameraMoveCanceledListener asInterface(IBinder iBinder) {
+            if (iBinder == null) {
+                return null;
+            }
+            IInterface iInterfaceQueryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.maps.internal.IOnCameraMoveCanceledListener");
+            return iInterfaceQueryLocalInterface instanceof IOnCameraMoveCanceledListener ? (IOnCameraMoveCanceledListener) iInterfaceQueryLocalInterface : new Proxy(iBinder);
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+        @Override // com.google.android.aidl.BaseStub
+        protected boolean dispatchTransaction(int i, Parcel parcel, Parcel parcel2, int i2) {
+            if (i != 1) {
+                return false;
+            }
+            onCameraMoveCanceled();
+            parcel2.writeNoException();
+            return true;
+        }
+    }
+
+    void onCameraMoveCanceled();
+}

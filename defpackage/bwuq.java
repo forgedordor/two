@@ -1,0 +1,23 @@
+package defpackage;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.apps.messaging.shared.api.messaging.Conversation;
+import com.google.android.apps.messaging.shared.datamodel.etouffee.info.DetailsPageE2eeInfoRequest;
+
+/* compiled from: PG */
+/* loaded from: classes7.dex */
+public final class bwuq implements Parcelable.Creator {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        parcel.getClass();
+        return new DetailsPageE2eeInfoRequest(parcel.readString(), (Conversation) parcel.readParcelable(DetailsPageE2eeInfoRequest.class.getClassLoader()), (elyd) Enum.valueOf(elyd.class, parcel.readString()));
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new DetailsPageE2eeInfoRequest[i];
+    }
+}

@@ -1,0 +1,22 @@
+package com.sun.jna;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+public class NativeLong extends IntegerType {
+    public static final int SIZE = Native.LONG_SIZE;
+    private static final long serialVersionUID = 1;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public NativeLong() {
+        this(0L);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    public NativeLong(long j) {
+        this(j, false);
+    }
+
+    public NativeLong(long j, boolean z) {
+        super(SIZE, j, z);
+    }
+}

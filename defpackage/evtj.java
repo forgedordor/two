@@ -1,0 +1,29 @@
+package defpackage;
+
+import java.io.IOException;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public class evtj extends IOException {
+    private static final long serialVersionUID = -1616151763072450476L;
+    public boolean a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public evtj(IOException iOException) {
+        super(iOException.getMessage(), iOException);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    final void a() {
+        this.a = true;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    public evtj(String str) {
+        super(str);
+    }
+
+    public evtj(String str, IOException iOException) {
+        super(str, iOException);
+    }
+}

@@ -1,0 +1,18 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes8.dex */
+public final class chnr implements eyif {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static eucy a(eucy eucyVar, fcsu fcsuVar, cepb cepbVar) {
+        fcsuVar.getClass();
+        cepbVar.getClass();
+        return ((Boolean) fcsuVar.b()).booleanValue() ? (eucy) eucyVar.n(estq.b, 8720) : (eucy) eucyVar.l(cepbVar.g(9));
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fcsu
+    public final /* bridge */ /* synthetic */ Object b() {
+        throw null;
+    }
+}

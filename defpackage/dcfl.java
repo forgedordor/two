@@ -1,0 +1,17 @@
+package defpackage;
+
+import android.os.Looper;
+
+/* compiled from: PG */
+/* loaded from: classes3.dex */
+public final class dcfl {
+    public static final dcfl a = new dcfk().a();
+    public final dciv b;
+    public final Looper c;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public dcfl(dciv dcivVar, Looper looper) {
+        this.b = dcivVar;
+        this.c = looper;
+    }
+}

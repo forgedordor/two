@@ -1,0 +1,59 @@
+package defpackage;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class eutm extends evsn implements evui {
+    public static final eutm a;
+    private static volatile evuo e;
+    public int b;
+    public eutl c;
+    public eutl d;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    static {
+        eutm eutmVar = new eutm();
+        a = eutmVar;
+        evsn.registerDefaultInstance(eutm.class, eutmVar);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private eutm() {
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.evsn
+    protected final Object dynamicMethod(evsm evsmVar, Object obj, Object obj2) {
+        evuo evsgVar;
+        int iOrdinal = evsmVar.ordinal();
+        if (iOrdinal == 0) {
+            return (byte) 1;
+        }
+        if (iOrdinal == 2) {
+            return newMessageInfo(a, "\u0000\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001ဉ\u0000\u0002ဉ\u0001", new Object[]{"b", "c", "d"});
+        }
+        if (iOrdinal == 3) {
+            return new eutm();
+        }
+        if (iOrdinal == 4) {
+            return new eutj();
+        }
+        if (iOrdinal == 5) {
+            return a;
+        }
+        if (iOrdinal != 6) {
+            throw null;
+        }
+        evuo evuoVar = e;
+        if (evuoVar != null) {
+            return evuoVar;
+        }
+        synchronized (eutm.class) {
+            evsgVar = e;
+            if (evsgVar == null) {
+                evsgVar = new evsg(a);
+                e = evsgVar;
+            }
+        }
+        return evsgVar;
+    }
+}

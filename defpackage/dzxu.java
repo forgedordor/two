@@ -1,0 +1,21 @@
+package defpackage;
+
+import android.os.Binder;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final /* synthetic */ class dzxu {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static Object a(dzxv dzxvVar) {
+        try {
+            return dzxvVar.a();
+        } catch (SecurityException unused) {
+            long jClearCallingIdentity = Binder.clearCallingIdentity();
+            try {
+                return dzxvVar.a();
+            } finally {
+                Binder.restoreCallingIdentity(jClearCallingIdentity);
+            }
+        }
+    }
+}

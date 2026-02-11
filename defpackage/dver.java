@@ -1,0 +1,13 @@
+package defpackage;
+
+import java.io.InputStream;
+
+/* compiled from: PG */
+/* loaded from: classes4.dex */
+public final /* synthetic */ class dver implements ejvr {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.ejvr
+    public final Object apply(Object obj) {
+        return ejwi.j((InputStream) obj);
+    }
+}

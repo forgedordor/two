@@ -1,0 +1,17 @@
+package defpackage;
+
+import android.content.Context;
+import android.content.SharedPreferences;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+final class esjt {
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static SharedPreferences a(Context context) {
+        Context applicationContext = context.getApplicationContext();
+        if (applicationContext != null) {
+            context = applicationContext;
+        }
+        return context.getSharedPreferences("com.google.firebase.messaging", 0);
+    }
+}

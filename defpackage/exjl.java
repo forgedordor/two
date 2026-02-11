@@ -1,0 +1,20 @@
+package defpackage;
+
+import com.google.research.xeno.effect.Effect;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+final class exjl implements Effect.NativeLoadCallback {
+    final /* synthetic */ exjr a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public exjl(exjr exjrVar) {
+        this.a = exjrVar;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.research.xeno.effect.Effect.NativeLoadCallback
+    public final void onCompletion(long j, String str) {
+        Effect.b(this.a, j != 0 ? new Effect(j) : null, str);
+    }
+}

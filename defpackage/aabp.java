@@ -1,0 +1,21 @@
+package defpackage;
+
+import java.util.List;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+public final class aabp implements fdap {
+    final /* synthetic */ List a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public aabp(List list) {
+        this.a = list;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // defpackage.fdap
+    public final /* synthetic */ Object invoke(Object obj) {
+        this.a.get(((Number) obj).intValue());
+        return null;
+    }
+}

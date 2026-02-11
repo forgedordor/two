@@ -1,0 +1,18 @@
+package defpackage;
+
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+/* compiled from: PG */
+/* loaded from: classes2.dex */
+public final class yrn {
+    public final yjr a;
+    public final Map b;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public yrn(yjr yjrVar) {
+        yjrVar.getClass();
+        this.a = yjrVar;
+        this.b = new LinkedHashMap();
+    }
+}

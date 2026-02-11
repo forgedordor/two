@@ -1,0 +1,62 @@
+package defpackage;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.List;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class raf {
+    protected static final Comparator a = new rae();
+    private final List b = new ArrayList();
+    private final List c = new ArrayList(64);
+    private int d = 0;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    private final synchronized void c() {
+        while (this.d > 4096) {
+            byte[] bArr = (byte[]) this.b.remove(0);
+            this.c.remove(bArr);
+            this.d -= bArr.length;
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final synchronized void a(byte[] bArr) {
+        if (bArr != null) {
+            int length = bArr.length;
+            if (length <= 4096) {
+                this.b.add(bArr);
+                List list = this.c;
+                int iBinarySearch = Collections.binarySearch(list, bArr, a);
+                if (iBinarySearch < 0) {
+                    iBinarySearch = (-iBinarySearch) - 1;
+                }
+                list.add(iBinarySearch, bArr);
+                this.d += length;
+                c();
+            }
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public final synchronized byte[] b(int i) {
+        int i2 = 0;
+        while (true) {
+            List list = this.c;
+            if (i2 >= list.size()) {
+                return new byte[i];
+            }
+            byte[] bArr = (byte[]) list.get(i2);
+            int length = bArr.length;
+            if (length >= i) {
+                this.d -= length;
+                list.remove(i2);
+                this.b.remove(bArr);
+                return bArr;
+            }
+            i2++;
+        }
+    }
+}

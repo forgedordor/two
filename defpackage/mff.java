@@ -1,0 +1,88 @@
+package defpackage;
+
+import android.text.TextUtils;
+import android.util.Log;
+import java.net.UnknownHostException;
+
+/* compiled from: PG */
+/* loaded from: classes.dex */
+public final class mff {
+    private static final Object a = new Object();
+    private static final mfe b = mfe.a;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static String a(String str, Throwable th) {
+        String strReplace;
+        if (th != null) {
+            synchronized (a) {
+                Throwable cause = th;
+                while (true) {
+                    if (cause == null) {
+                        strReplace = Log.getStackTraceString(th).trim().replace("\t", "    ");
+                        break;
+                    }
+                    if (cause instanceof UnknownHostException) {
+                        strReplace = "UnknownHostException (no network)";
+                        break;
+                    }
+                    cause = cause.getCause();
+                }
+            }
+        } else {
+            strReplace = null;
+        }
+        if (TextUtils.isEmpty(strReplace)) {
+            return str;
+        }
+        return str + "\n  " + strReplace.replace("\n", "\n  ") + "\n";
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void b(String str, String str2) {
+        synchronized (a) {
+            b.a(str, str2, null);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void c(String str, String str2) {
+        synchronized (a) {
+            b.b(str, str2, null);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void d(String str, String str2, Throwable th) {
+        synchronized (a) {
+            b.b(str, str2, th);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void e(String str, String str2) {
+        synchronized (a) {
+            Log.i(str, a(str2, null));
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void f(String str, String str2) {
+        synchronized (a) {
+            b.c(str, str2, null);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void g(String str, String str2, Throwable th) {
+        synchronized (a) {
+            b.c(str, str2, th);
+        }
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public static void h(Throwable th) {
+        synchronized (a) {
+            b.a("DefaultCodec", "MediaCodec error", th);
+        }
+    }
+}

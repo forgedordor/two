@@ -1,0 +1,29 @@
+package defpackage;
+
+import j$.util.Optional;
+import java.util.UUID;
+
+/* compiled from: PG */
+/* loaded from: classes5.dex */
+public final class ebro {
+    public final /* synthetic */ ebrs a;
+    public final /* synthetic */ boolean b;
+    public final /* synthetic */ Optional c;
+    public final /* synthetic */ Optional d;
+    public final /* synthetic */ int e;
+    public final /* synthetic */ UUID f;
+    public final /* synthetic */ boolean g;
+    public final /* synthetic */ int h;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public ebro(ebrs ebrsVar, boolean z, Optional optional, Optional optional2, int i, UUID uuid, boolean z2, int i2) {
+        this.a = ebrsVar;
+        this.b = z;
+        this.c = optional;
+        this.d = optional2;
+        this.e = i;
+        this.f = uuid;
+        this.g = z2;
+        this.h = i2;
+    }
+}
